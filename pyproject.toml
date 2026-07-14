@@ -1,0 +1,16 @@
+[tool.poetry]
+name = "composio-integration-research"
+version = "0.1.0"
+description = "AI-powered integration research, verification, analysis, and case-study system"
+authors = ["Antigravity"]
+readme = "README.md"
+packages = [{include = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+pydantic = "^2.0"
+pytest = "^7.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

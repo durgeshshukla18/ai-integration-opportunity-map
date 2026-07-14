@@ -1,0 +1,62 @@
+# Environments
+.env
+.env.*
+!.env.example
+
+# Python cache and files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.tox/
+.coverage
+.cache
+htmlcov/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv
+venv
+ENV
+env
+
+# Node and UI cache
+node_modules/
+.svelte-kit/
+.next/
+out/
+build/
+
+# Browser artifacts & logs
+playwright browser artifacts
+playwright/
+.playwright/
+temporary files
+local logs
+secret-bearing caches
+*.log
+logs/
+
+# Local OS files
+.DS_Store
+.DS_Store?
+ehthumbs.db
+Icon?
+Thumbs.db

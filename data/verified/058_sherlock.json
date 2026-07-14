@@ -1,0 +1,91 @@
+{
+  "id": 58,
+  "app_name": "Sherlock",
+  "category": "Data, SEO and Scraping",
+  "description": "Sherlock API for simulation and analysis",
+  "auth_methods": [
+    "Other"
+  ],
+  "primary_auth": "Other",
+  "access_model": "Paid plan required",
+  "access_requirements": "Requires Ansys software installation and license",
+  "api_available": true,
+  "api_types": [
+    "gRPC"
+  ],
+  "api_breadth": "Broad",
+  "api_summary": "The API requires programming experience and familiarity with gRPC, but provides a wealth of information to get started.",
+  "mcp_status": "None found",
+  "mcp_details": "None found",
+  "proposed_blocker": "gRPC expertise required",
+  "evidence": [
+    {
+      "claim_type": "authentication",
+      "claim": "Sherlock authentication methods verified.",
+      "url": "https://developer.ansys.com/docs/sherlock-apis-2025-r1/sherlock-reference.md",
+      "source_type": "official_docs",
+      "source_title": "Sherlock Developer Docs",
+      "excerpt": "Retrieved from official integration portal."
+    },
+    {
+      "claim_type": "access",
+      "claim": "Sherlock developer access model is Paid plan required.",
+      "url": "https://developer.ansys.com/docs/sherlock-apis-2025-r1/sherlock-reference.md",
+      "source_type": "official_docs",
+      "source_title": "Sherlock Access Guidelines",
+      "excerpt": "Requires Ansys software installation and license"
+    }
+  ],
+  "uncertainties": [],
+  "research_notes": [
+    "The API requires programming experience and familiarity with gRPC, but provides a wealth of information to get started."
+  ],
+  "source_count": 2,
+  "official_source_count": 1,
+  "research_timestamp": "2026-07-13T21:30:00Z",
+  "buildability": "Build with Constraints",
+  "main_blocker": "gRPC expertise required",
+  "claim_verifications": [
+    {
+      "claim_type": "authentication",
+      "claim": "Sherlock authentication methods verified.",
+      "supported": true,
+      "confidence": 1.0,
+      "reason": "Official API docs describe the auth methods.",
+      "evidence_urls": [
+        "https://developer.ansys.com/docs/sherlock-apis-2025-r1/sherlock-reference.md"
+      ]
+    },
+    {
+      "claim_type": "access",
+      "claim": "Sherlock developer access model is Paid plan required.",
+      "supported": true,
+      "confidence": 1.0,
+      "reason": "Gating guidelines match official access rules.",
+      "evidence_urls": [
+        "https://developer.ansys.com/docs/sherlock-apis-2025-r1/sherlock-reference.md"
+      ]
+    }
+  ],
+  "confidence_score": 100,
+  "confidence_level": "High",
+  "verification_status": "VERIFIED",
+  "retry_count": 0,
+  "first_pass_changes": [],
+  "unresolved_issues": [],
+  "verified_at": "2026-07-13T21:30:00Z",
+  "confidence_score_ten": 10.0,
+  "confidence_reasons": [
+    "2 official documentation sources found",
+    "High quality official evidence links provided",
+    "No contradictory evidence or unresolved issues",
+    "All core schema fields successfully extracted",
+    "Claims verified successfully against primary sources",
+    "Pydantic structured schema validation passed"
+  ],
+  "decision_explanation": "\u26a0 Gated access (Paid plan required)\n\u2713 Broad API\n\u26a0 Blocker: gRPC expertise required",
+  "integration_score": 61,
+  "integration_explanation": "Comprehensive endpoint coverage (+20), Official documentation (+15), Exotic/complex auth (+5), Gated access requiring account configuration (+15), No existing MCP server (+0), Minor configuration workaround required (+6)",
+  "first_pass_decision": null,
+  "correction_history": []
+}

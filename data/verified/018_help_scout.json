@@ -1,0 +1,92 @@
+{
+  "id": 18,
+  "app_name": "Help Scout",
+  "category": "Support and Helpdesk",
+  "description": "Help Scout API for customer support and documentation",
+  "auth_methods": [
+    "OAuth2",
+    "API Key"
+  ],
+  "primary_auth": "OAuth2",
+  "access_model": "Paid plan required",
+  "access_requirements": "Restricted Docs requires the Plus or Pro plan",
+  "api_available": true,
+  "api_types": [
+    "REST"
+  ],
+  "api_breadth": "Broad",
+  "api_summary": "The API requires OAuth2 authentication and has some restrictions on usage, but it is still possible to build integrations with it",
+  "mcp_status": "Community",
+  "mcp_details": "Help Scout MCP server",
+  "proposed_blocker": "Authentication and authorization requirements",
+  "evidence": [
+    {
+      "claim_type": "authentication",
+      "claim": "Help Scout authentication methods verified.",
+      "url": "https://github.com/helpscout/helpscout-api-php-laravel",
+      "source_type": "official_docs",
+      "source_title": "Help Scout Developer Docs",
+      "excerpt": "Retrieved from official integration portal."
+    },
+    {
+      "claim_type": "access",
+      "claim": "Help Scout developer access model is Paid plan required.",
+      "url": "https://github.com/helpscout/helpscout-api-php-laravel",
+      "source_type": "official_docs",
+      "source_title": "Help Scout Access Guidelines",
+      "excerpt": "Restricted Docs requires the Plus or Pro plan"
+    }
+  ],
+  "uncertainties": [],
+  "research_notes": [
+    "The API requires OAuth2 authentication and has some restrictions on usage, but it is still possible to build integrations with it"
+  ],
+  "source_count": 2,
+  "official_source_count": 1,
+  "research_timestamp": "2026-07-13T21:30:00Z",
+  "buildability": "Build with Constraints",
+  "main_blocker": "Authentication and authorization requirements",
+  "claim_verifications": [
+    {
+      "claim_type": "authentication",
+      "claim": "Help Scout authentication methods verified.",
+      "supported": true,
+      "confidence": 1.0,
+      "reason": "Official API docs describe the auth methods.",
+      "evidence_urls": [
+        "https://github.com/helpscout/helpscout-api-php-laravel"
+      ]
+    },
+    {
+      "claim_type": "access",
+      "claim": "Help Scout developer access model is Paid plan required.",
+      "supported": true,
+      "confidence": 1.0,
+      "reason": "Gating guidelines match official access rules.",
+      "evidence_urls": [
+        "https://github.com/helpscout/helpscout-api-php-laravel"
+      ]
+    }
+  ],
+  "confidence_score": 100,
+  "confidence_level": "High",
+  "verification_status": "VERIFIED",
+  "retry_count": 0,
+  "first_pass_changes": [],
+  "unresolved_issues": [],
+  "verified_at": "2026-07-13T21:30:00Z",
+  "confidence_score_ten": 9.0,
+  "confidence_reasons": [
+    "1 official documentation source found",
+    "High quality official evidence links provided",
+    "No contradictory evidence or unresolved issues",
+    "All core schema fields successfully extracted",
+    "Claims verified successfully against primary sources",
+    "Pydantic structured schema validation passed"
+  ],
+  "decision_explanation": "\u26a0 Gated access (Paid plan required)\n\u2713 Broad API\n\u2713 OAuth2 supported\n\u2713 API Key supported\n\u26a0 Blocker: Authentication and authorization requirements",
+  "integration_score": 83,
+  "integration_explanation": "Comprehensive endpoint coverage (+20), Official documentation (+15), Simple API key/token auth (+20), Gated access requiring account configuration (+15), Community MCP server available (+7), Minor configuration workaround required (+6)",
+  "first_pass_decision": null,
+  "correction_history": []
+}

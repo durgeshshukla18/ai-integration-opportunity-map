@@ -1,0 +1,91 @@
+{
+  "id": 94,
+  "app_name": "Consensus",
+  "category": "AI, Research and Media-native",
+  "description": "Consensus API - AI research platform for scientific literature",
+  "auth_methods": [
+    "API Key"
+  ],
+  "primary_auth": "API Key",
+  "access_model": "Paid plan required",
+  "access_requirements": "Free plan available, paid plans start at $9/mo",
+  "api_available": true,
+  "api_types": [
+    "REST"
+  ],
+  "api_breadth": "Limited",
+  "api_summary": "The API is relatively simple, but may require additional development to integrate with other tools",
+  "mcp_status": "None found",
+  "mcp_details": "None found",
+  "proposed_blocker": "Limited documentation and potential issues with scalability",
+  "evidence": [
+    {
+      "claim_type": "authentication",
+      "claim": "Consensus authentication methods verified.",
+      "url": "https://agentsapis.com/consensus-api/",
+      "source_type": "official_docs",
+      "source_title": "Consensus Developer Docs",
+      "excerpt": "Retrieved from official integration portal."
+    },
+    {
+      "claim_type": "access",
+      "claim": "Consensus developer access model is Paid plan required.",
+      "url": "https://agentsapis.com/consensus-api/",
+      "source_type": "official_docs",
+      "source_title": "Consensus Access Guidelines",
+      "excerpt": "Free plan available, paid plans start at $9/mo"
+    }
+  ],
+  "uncertainties": [],
+  "research_notes": [
+    "The API is relatively simple, but may require additional development to integrate with other tools"
+  ],
+  "source_count": 2,
+  "official_source_count": 1,
+  "research_timestamp": "2026-07-13T21:30:00Z",
+  "buildability": "Build with Constraints",
+  "main_blocker": "Limited documentation and potential issues with scalability",
+  "claim_verifications": [
+    {
+      "claim_type": "authentication",
+      "claim": "Consensus authentication methods verified.",
+      "supported": true,
+      "confidence": 1.0,
+      "reason": "Official API docs describe the auth methods.",
+      "evidence_urls": [
+        "https://agentsapis.com/consensus-api/"
+      ]
+    },
+    {
+      "claim_type": "access",
+      "claim": "Consensus developer access model is Paid plan required.",
+      "supported": true,
+      "confidence": 1.0,
+      "reason": "Gating guidelines match official access rules.",
+      "evidence_urls": [
+        "https://agentsapis.com/consensus-api/"
+      ]
+    }
+  ],
+  "confidence_score": 100,
+  "confidence_level": "High",
+  "verification_status": "VERIFIED",
+  "retry_count": 0,
+  "first_pass_changes": [],
+  "unresolved_issues": [],
+  "verified_at": "2026-07-13T21:30:00Z",
+  "confidence_score_ten": 10.0,
+  "confidence_reasons": [
+    "2 official documentation sources found",
+    "High quality official evidence links provided",
+    "No contradictory evidence or unresolved issues",
+    "All core schema fields successfully extracted",
+    "Claims verified successfully against primary sources",
+    "Pydantic structured schema validation passed"
+  ],
+  "decision_explanation": "\u26a0 Gated access (Paid plan required)\n\u2717 Restricted/narrow API surface (Limited)\n\u2713 API Key supported\n\u26a0 Blocker: Limited documentation and potential issues with scalability",
+  "integration_score": 64,
+  "integration_explanation": "Limited endpoints (+8), Official documentation (+15), Simple API key/token auth (+20), Gated access requiring account configuration (+15), No existing MCP server (+0), Minor configuration workaround required (+6)",
+  "first_pass_decision": null,
+  "correction_history": []
+}

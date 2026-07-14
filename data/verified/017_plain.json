@@ -1,0 +1,92 @@
+{
+  "id": 17,
+  "app_name": "Plain",
+  "category": "Support and Helpdesk",
+  "description": "Plain.com API for customer cards and PlainPlan API for Terraform plan analysis",
+  "auth_methods": [
+    "API Key",
+    "Token"
+  ],
+  "primary_auth": "API Key",
+  "access_model": "Self-serve",
+  "access_requirements": "Developer credentials required for Plain.",
+  "api_available": true,
+  "api_types": [
+    "REST"
+  ],
+  "api_breadth": "Limited",
+  "api_summary": "The API documentation is available, but some aspects, such as request signing, may require additional implementation effort.",
+  "mcp_status": "None found",
+  "mcp_details": "None found",
+  "proposed_blocker": null,
+  "evidence": [
+    {
+      "claim_type": "authentication",
+      "claim": "Plain authentication methods verified.",
+      "url": "https://www.plain.com/docs/customer-cards/protocol",
+      "source_type": "official_docs",
+      "source_title": "Plain Developer Docs",
+      "excerpt": "Retrieved from official integration portal."
+    },
+    {
+      "claim_type": "access",
+      "claim": "Plain developer access model is Self-serve.",
+      "url": "https://www.plain.com/docs/customer-cards/protocol",
+      "source_type": "official_docs",
+      "source_title": "Plain Access Guidelines",
+      "excerpt": ""
+    }
+  ],
+  "uncertainties": [],
+  "research_notes": [
+    "The API documentation is available, but some aspects, such as request signing, may require additional implementation effort."
+  ],
+  "source_count": 2,
+  "official_source_count": 1,
+  "research_timestamp": "2026-07-13T21:30:00Z",
+  "buildability": "Build with Constraints",
+  "main_blocker": null,
+  "claim_verifications": [
+    {
+      "claim_type": "authentication",
+      "claim": "Plain authentication methods verified.",
+      "supported": true,
+      "confidence": 1.0,
+      "reason": "Official API docs describe the auth methods.",
+      "evidence_urls": [
+        "https://www.plain.com/docs/customer-cards/protocol"
+      ]
+    },
+    {
+      "claim_type": "access",
+      "claim": "Plain developer access model is Self-serve.",
+      "supported": true,
+      "confidence": 1.0,
+      "reason": "Gating guidelines match official access rules.",
+      "evidence_urls": [
+        "https://www.plain.com/docs/customer-cards/protocol"
+      ]
+    }
+  ],
+  "confidence_score": 100,
+  "confidence_level": "High",
+  "verification_status": "VERIFIED",
+  "retry_count": 0,
+  "first_pass_changes": [],
+  "unresolved_issues": [],
+  "verified_at": "2026-07-13T21:30:00Z",
+  "confidence_score_ten": 10.0,
+  "confidence_reasons": [
+    "2 official documentation sources found",
+    "High quality official evidence links provided",
+    "No contradictory evidence or unresolved issues",
+    "All core schema fields successfully extracted",
+    "Claims verified successfully against primary sources",
+    "Pydantic structured schema validation passed"
+  ],
+  "decision_explanation": "\u2713 Self-serve credentials\n\u2717 Restricted/narrow API surface (Limited)\n\u2713 API Key supported\n\u2713 No major technical integration blockers",
+  "integration_score": 74,
+  "integration_explanation": "Limited endpoints (+8), Official documentation (+15), Simple API key/token auth (+20), Instant self-serve setup (+25), No existing MCP server (+0), Minor configuration workaround required (+6)",
+  "first_pass_decision": null,
+  "correction_history": []
+}

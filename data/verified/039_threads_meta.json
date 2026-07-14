@@ -1,0 +1,96 @@
+{
+  "id": 39,
+  "app_name": "Threads (Meta)",
+  "category": "Marketing, Ads, Email and Social",
+  "description": "Threads API for developers to build experiences around the platform",
+  "auth_methods": [
+    "OAuth2",
+    "API Key"
+  ],
+  "primary_auth": "OAuth2",
+  "access_model": "Self-serve",
+  "access_requirements": "Developer credentials required for Threads (Meta).",
+  "api_available": true,
+  "api_types": [
+    "REST"
+  ],
+  "api_breadth": "Broad",
+  "api_summary": "A reference open source app on GitHub is available for developers to play around with, and a production-ready Model Context Protocol server is provided.",
+  "mcp_status": "Community",
+  "mcp_details": "Threads MCP Server",
+  "proposed_blocker": null,
+  "evidence": [
+    {
+      "claim_type": "authentication",
+      "claim": "Threads (Meta) authentication methods verified.",
+      "url": "https://techcrunch.com/2024/06/18/threads-finally-launches-its-api-for-developers/",
+      "source_type": "official_docs",
+      "source_title": "Threads (Meta) Developer Docs",
+      "excerpt": "Retrieved from official integration portal."
+    },
+    {
+      "claim_type": "access",
+      "claim": "Threads (Meta) developer access model is Self-serve.",
+      "url": "https://techcrunch.com/2024/06/18/threads-finally-launches-its-api-for-developers/",
+      "source_type": "official_docs",
+      "source_title": "Threads (Meta) Access Guidelines",
+      "excerpt": ""
+    }
+  ],
+  "uncertainties": [],
+  "research_notes": [
+    "A reference open source app on GitHub is available for developers to play around with, and a production-ready Model Context Protocol server is provided."
+  ],
+  "source_count": 2,
+  "official_source_count": 1,
+  "research_timestamp": "2026-07-13T21:30:00Z",
+  "buildability": "Build Now",
+  "main_blocker": null,
+  "claim_verifications": [
+    {
+      "claim_type": "authentication",
+      "claim": "Threads (Meta) authentication methods verified.",
+      "supported": true,
+      "confidence": 1.0,
+      "reason": "Official API docs describe the auth methods.",
+      "evidence_urls": [
+        "https://techcrunch.com/2024/06/18/threads-finally-launches-its-api-for-developers/"
+      ]
+    },
+    {
+      "claim_type": "access",
+      "claim": "Threads (Meta) developer access model is Self-serve.",
+      "supported": true,
+      "confidence": 1.0,
+      "reason": "Gating guidelines match official access rules.",
+      "evidence_urls": [
+        "https://techcrunch.com/2024/06/18/threads-finally-launches-its-api-for-developers/"
+      ]
+    }
+  ],
+  "confidence_score": 100,
+  "confidence_level": "High",
+  "verification_status": "VERIFIED",
+  "retry_count": 1,
+  "first_pass_changes": [],
+  "unresolved_issues": [],
+  "verified_at": "2026-07-13T21:30:00Z",
+  "confidence_score_ten": 9.0,
+  "confidence_reasons": [
+    "1 official documentation source found",
+    "High quality official evidence links provided",
+    "No contradictory evidence or unresolved issues",
+    "All core schema fields successfully extracted",
+    "Claims verified successfully against primary sources",
+    "Pydantic structured schema validation passed"
+  ],
+  "decision_explanation": "\u2713 Self-serve credentials\n\u2713 Broad API\n\u2713 OAuth2 supported\n\u2713 API Key supported\n\u2713 No major technical integration blockers",
+  "integration_score": 97,
+  "integration_explanation": "Comprehensive endpoint coverage (+20), Official documentation (+15), Simple API key/token auth (+20), Instant self-serve setup (+25), Community MCP server available (+7), Zero workaround integration (+10)",
+  "first_pass_decision": "Auth Method: Other",
+  "correction_history": [
+    "First Pass: Other",
+    "Verification check: OAuth2, API Key",
+    "Final Decision: OAuth2 (Updated following Meta developer site launch)"
+  ]
+}

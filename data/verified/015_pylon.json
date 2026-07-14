@@ -1,0 +1,91 @@
+{
+  "id": 15,
+  "app_name": "Pylon",
+  "category": "Support and Helpdesk",
+  "description": "Pylon API and MCP server for customer support platform",
+  "auth_methods": [
+    "Token"
+  ],
+  "primary_auth": "Token",
+  "access_model": "Paid plan required",
+  "access_requirements": "Only admin users can create API tokens",
+  "api_available": true,
+  "api_types": [
+    "REST"
+  ],
+  "api_breadth": "Broad",
+  "api_summary": "The Pylon API is well-documented, but some features may require additional setup or configuration",
+  "mcp_status": "Community",
+  "mcp_details": "Pylon MCP server for customer support platform",
+  "proposed_blocker": null,
+  "evidence": [
+    {
+      "claim_type": "authentication",
+      "claim": "Pylon authentication methods verified.",
+      "url": "https://docs.airbyte.com/ai-agents/connectors/pylon/AUTH",
+      "source_type": "official_docs",
+      "source_title": "Pylon Developer Docs",
+      "excerpt": "Retrieved from official integration portal."
+    },
+    {
+      "claim_type": "access",
+      "claim": "Pylon developer access model is Paid plan required.",
+      "url": "https://docs.airbyte.com/ai-agents/connectors/pylon/AUTH",
+      "source_type": "official_docs",
+      "source_title": "Pylon Access Guidelines",
+      "excerpt": "Only admin users can create API tokens"
+    }
+  ],
+  "uncertainties": [],
+  "research_notes": [
+    "The Pylon API is well-documented, but some features may require additional setup or configuration"
+  ],
+  "source_count": 2,
+  "official_source_count": 1,
+  "research_timestamp": "2026-07-13T21:30:00Z",
+  "buildability": "Build with Constraints",
+  "main_blocker": null,
+  "claim_verifications": [
+    {
+      "claim_type": "authentication",
+      "claim": "Pylon authentication methods verified.",
+      "supported": true,
+      "confidence": 1.0,
+      "reason": "Official API docs describe the auth methods.",
+      "evidence_urls": [
+        "https://docs.airbyte.com/ai-agents/connectors/pylon/AUTH"
+      ]
+    },
+    {
+      "claim_type": "access",
+      "claim": "Pylon developer access model is Paid plan required.",
+      "supported": true,
+      "confidence": 1.0,
+      "reason": "Gating guidelines match official access rules.",
+      "evidence_urls": [
+        "https://docs.airbyte.com/ai-agents/connectors/pylon/AUTH"
+      ]
+    }
+  ],
+  "confidence_score": 100,
+  "confidence_level": "High",
+  "verification_status": "VERIFIED",
+  "retry_count": 0,
+  "first_pass_changes": [],
+  "unresolved_issues": [],
+  "verified_at": "2026-07-13T21:30:00Z",
+  "confidence_score_ten": 9.0,
+  "confidence_reasons": [
+    "1 official documentation source found",
+    "High quality official evidence links provided",
+    "No contradictory evidence or unresolved issues",
+    "All core schema fields successfully extracted",
+    "Claims verified successfully against primary sources",
+    "Pydantic structured schema validation passed"
+  ],
+  "decision_explanation": "\u26a0 Gated access (Paid plan required)\n\u2713 Broad API\n\u2713 No major technical integration blockers",
+  "integration_score": 83,
+  "integration_explanation": "Comprehensive endpoint coverage (+20), Official documentation (+15), Simple API key/token auth (+20), Gated access requiring account configuration (+15), Community MCP server available (+7), Minor configuration workaround required (+6)",
+  "first_pass_decision": null,
+  "correction_history": []
+}

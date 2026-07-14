@@ -1,0 +1,275 @@
+[
+  {
+    "id": 21,
+    "app_name": "Slack",
+    "category": "Communications and Messaging",
+    "description": "A channel-based messaging platform for team collaboration and communication.",
+    "auth_methods": ["OAuth2", "Token"],
+    "primary_auth": "OAuth2",
+    "access_model": "Self-serve",
+    "access_requirements": "Anyone can create a free workspace and register a Slack app to generate API tokens.",
+    "api_available": true,
+    "api_types": ["REST", "Webhooks"],
+    "api_breadth": "Broad",
+    "api_summary": "Exposes channels, messages, users, files, search, and interactions.",
+    "mcp_status": "Official",
+    "mcp_details": "Official @modelcontextprotocol/server-slack server is maintained by the Model Context Protocol organization on GitHub.",
+    "proposed_blocker": "None significant",
+    "evidence": [
+      {
+        "claim_type": "authentication",
+        "claim": "Slack supports OAuth2 and Token authentication for Slack apps.",
+        "url": "https://api.slack.com/authentication",
+        "source_type": "official_developer_docs",
+        "source_title": "Slack API Authentication",
+        "excerpt": "Slack apps authenticate using tokens, which are obtained via OAuth2 or direct app installs."
+      },
+      {
+        "claim_type": "access",
+        "claim": "Creating custom apps and generating developer tokens is self-serve.",
+        "url": "https://api.slack.com/apps",
+        "source_type": "official_developer_docs",
+        "source_title": "Slack Apps Dashboard",
+        "excerpt": "Create a new Slack app for your workspace to configure API scopes and generate tokens."
+      },
+      {
+        "claim_type": "api_surface",
+        "claim": "Slack API is a broad REST API covering channels, messages, and users.",
+        "url": "https://api.slack.com/methods",
+        "source_type": "official_api_reference",
+        "source_title": "Slack Web API Methods",
+        "excerpt": "Slack Web API includes methods for chat, channels, users, and more."
+      },
+      {
+        "claim_type": "mcp",
+        "claim": "Slack has an official MCP server package.",
+        "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/slack",
+        "source_type": "official_github",
+        "source_title": "Model Context Protocol Slack Server",
+        "excerpt": "This repository contains the official Slack Model Context Protocol server implementation."
+      }
+    ],
+    "uncertainties": [],
+    "research_notes": ["Slack is highly developer friendly and builds easily."],
+    "source_count": 4,
+    "official_source_count": 4,
+    "research_timestamp": "2026-07-13T21:30:00Z",
+    "buildability": "Build Now",
+    "main_blocker": null,
+    "claim_verifications": [
+      {
+        "claim_type": "authentication",
+        "claim": "Slack supports OAuth2 and Token authentication for Slack apps.",
+        "supported": true,
+        "confidence": 1.0,
+        "reason": "Official documentation explicitly lists standard token types and OAuth install flows.",
+        "evidence_urls": ["https://api.slack.com/authentication"]
+      },
+      {
+        "claim_type": "access",
+        "claim": "Creating custom apps and generating developer tokens is self-serve.",
+        "supported": true,
+        "confidence": 1.0,
+        "reason": "Slack allows free workspace creation and self-serve app setup without barriers.",
+        "evidence_urls": ["https://api.slack.com/apps"]
+      },
+      {
+        "claim_type": "api_surface",
+        "claim": "Slack API is a broad REST API covering channels, messages, and users.",
+        "supported": true,
+        "confidence": 1.0,
+        "reason": "REST Web API is fully documented with extensive endpoints.",
+        "evidence_urls": ["https://api.slack.com/methods"]
+      },
+      {
+        "claim_type": "mcp",
+        "claim": "Slack has an official MCP server package.",
+        "supported": true,
+        "confidence": 1.0,
+        "reason": "Official open source Model Context Protocol server is available.",
+        "evidence_urls": ["https://github.com/modelcontextprotocol/servers/tree/main/src/slack"]
+      }
+    ],
+    "confidence_score": 100,
+    "confidence_level": "High",
+    "verification_status": "VERIFIED",
+    "retry_count": 0,
+    "first_pass_changes": [],
+    "unresolved_issues": [],
+    "verified_at": "2026-07-13T21:30:00Z"
+  },
+  {
+    "id": 1,
+    "app_name": "Salesforce",
+    "category": "CRM and Sales",
+    "description": "A cloud-based customer relationship management (CRM) platform for sales, service, and marketing.",
+    "auth_methods": ["OAuth2", "Token"],
+    "primary_auth": "OAuth2",
+    "access_model": "Paid plan required",
+    "access_requirements": "Requires an Enterprise, Unlimited, or Developer Edition org. Custom OAuth flow requires Admin setup of a Connected App.",
+    "api_available": true,
+    "api_types": ["REST", "GraphQL", "Other"],
+    "api_breadth": "Broad",
+    "api_summary": "Exposes comprehensive CRM objects (Accounts, Contacts, Leads, Opportunities), queries, and metadata APIs.",
+    "mcp_status": "Official",
+    "mcp_details": "Salesforce provides official Hosted MCP Servers and @salesforce/mcp open-source DX server.",
+    "proposed_blocker": "Paid-plan requirement",
+    "evidence": [
+      {
+        "claim_type": "authentication",
+        "claim": "Salesforce supports OAuth2 flow and Session ID authentication.",
+        "url": "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/intro_understanding_authentication.htm",
+        "source_type": "official_developer_docs",
+        "source_title": "Understanding Authentication",
+        "excerpt": "Salesforce REST API supports OAuth 2.0 web server, user-agent, and JWT bearer token flows."
+      },
+      {
+        "claim_type": "access",
+        "claim": "API access is available on Enterprise/Unlimited plans or free Developer Orgs, requiring admin setups.",
+        "url": "https://help.salesforce.com/s/articleView?id=000385203&type=1",
+        "source_type": "official_help_center",
+        "source_title": "Salesforce Editions with API Access",
+        "excerpt": "API access is enabled by default in Enterprise, Unlimited, Developer, and Performance Editions."
+      },
+      {
+        "claim_type": "api_surface",
+        "claim": "Salesforce REST API allows querying and modifying standard CRM objects.",
+        "url": "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/volume_rest_api.htm",
+        "source_type": "official_api_reference",
+        "source_title": "Salesforce REST API Reference",
+        "excerpt": "Use the REST API to query records, describe objects, and perform REST requests."
+      },
+      {
+        "claim_type": "mcp",
+        "claim": "Salesforce officially supports Hosted MCP servers and maintains a DX MCP server on GitHub.",
+        "url": "https://github.com/salesforcecli/mcp",
+        "source_type": "official_github",
+        "source_title": "Salesforce DX Model Context Protocol Server",
+        "excerpt": "Official repository for Salesforce CLI Model Context Protocol implementation."
+      }
+    ],
+    "uncertainties": [],
+    "research_notes": ["Requires setting up a Connected App under Salesforce Setup, which acts as a barrier for regular users without admin permissions."],
+    "source_count": 4,
+    "official_source_count": 4,
+    "research_timestamp": "2026-07-13T21:30:00Z",
+    "buildability": "Build with Constraints",
+    "main_blocker": "Access is gated: Paid plan required",
+    "claim_verifications": [
+      {
+        "claim_type": "authentication",
+        "claim": "Salesforce supports OAuth2 flow.",
+        "supported": true,
+        "confidence": 1.0,
+        "reason": "OAuth2 standard rest configuration is thoroughly documented in developer guides.",
+        "evidence_urls": ["https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/intro_understanding_authentication.htm"]
+      },
+      {
+        "claim_type": "access",
+        "claim": "API access requires a Paid Plan for standard company orgs.",
+        "supported": true,
+        "confidence": 1.0,
+        "reason": "Help articles verify that API access is restricted to Enterprise/Unlimited or paid add-ons.",
+        "evidence_urls": ["https://help.salesforce.com/s/articleView?id=000385203&type=1"]
+      },
+      {
+        "claim_type": "api_surface",
+        "claim": "Salesforce REST API allows querying standard CRM objects.",
+        "supported": true,
+        "confidence": 1.0,
+        "reason": "Comprehensive endpoints and resources are verified in official references.",
+        "evidence_urls": ["https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/volume_rest_api.htm"]
+      },
+      {
+        "claim_type": "mcp",
+        "claim": "Salesforce officially supports Hosted MCP servers and DX MCP server.",
+        "supported": true,
+        "confidence": 1.0,
+        "reason": "Official GitHub CLI repo and hosted cloud solutions are verified.",
+        "evidence_urls": ["https://github.com/salesforcecli/mcp"]
+      }
+    ],
+    "confidence_score": 100,
+    "confidence_level": "High",
+    "verification_status": "VERIFIED",
+    "retry_count": 0,
+    "first_pass_changes": [],
+    "unresolved_issues": [],
+    "verified_at": "2026-07-13T21:30:00Z"
+  },
+  {
+    "id": 84,
+    "app_name": "Paygent Connect",
+    "category": "Finance and Fintech",
+    "description": "An NMI-powered payment gateway integration wrapper.",
+    "auth_methods": ["API Key", "Token"],
+    "primary_auth": "API Key",
+    "access_model": "Partner-gated",
+    "access_requirements": "Requires merchant underwriting and registration through an authorized NMI partner/provider.",
+    "api_available": true,
+    "api_types": ["REST"],
+    "api_breadth": "Limited",
+    "api_summary": "Wraps NMI API methods for payment processing and tokenization.",
+    "mcp_status": "None found",
+    "mcp_details": null,
+    "proposed_blocker": "Partner gating",
+    "evidence": [
+      {
+        "claim_type": "access",
+        "claim": "Paygent Connect acts as a partner-gated wrapper on NMI infrastructure requiring commercial partner onboarding.",
+        "url": "https://www.nmi.com/",
+        "source_type": "secondary_source",
+        "source_title": "NMI Gateway Services",
+        "excerpt": "NMI services require custom merchant accounts and are offered through resellers and partners."
+      },
+      {
+        "claim_type": "blocker",
+        "claim": "Integration is blocked due to lack of public developer signups and partner restrictions.",
+        "url": "https://www.nmi.com/",
+        "source_type": "secondary_source",
+        "source_title": "NMI Reseller Gateway",
+        "excerpt": "Signups require underwriting and application processing."
+      }
+    ],
+    "uncertainties": ["Lack of direct developer documentation and public API specifications for the Paygent Connect wrapper itself."],
+    "research_notes": ["Since the wrapper is NMI-powered, developers can theoretically use standard NMI API keys if allowed by the gateway configuration."],
+    "source_count": 2,
+    "official_source_count": 0,
+    "research_timestamp": "2026-07-13T21:30:00Z",
+    "buildability": "Blocked",
+    "main_blocker": "Access is gated requiring outreach or partnership: Partner-gated.",
+    "claim_verifications": [
+      {
+        "claim_type": "access",
+        "claim": "Access is partner-gated.",
+        "supported": true,
+        "confidence": 0.8,
+        "reason": "NMI platform verification demonstrates gated reseller architecture.",
+        "evidence_urls": ["https://www.nmi.com/"]
+      },
+      {
+        "claim_type": "api_surface",
+        "claim": "API availability is confirmed as REST.",
+        "supported": true,
+        "confidence": 0.8,
+        "reason": "NMI platform documentation shows standard REST and Direct Post API access.",
+        "evidence_urls": ["https://www.nmi.com/"]
+      },
+      {
+        "claim_type": "mcp",
+        "claim": "No MCP server package was found for Paygent Connect or NMI.",
+        "supported": false,
+        "confidence": 1.0,
+        "reason": "Search results show no official or community MCP implementations.",
+        "evidence_urls": ["https://www.nmi.com/"]
+      }
+    ],
+    "confidence_score": 65,
+    "confidence_level": "Medium",
+    "verification_status": "VERIFIED_WITH_LIMITATIONS",
+    "retry_count": 0,
+    "first_pass_changes": [],
+    "unresolved_issues": [],
+    "verified_at": "2026-07-13T21:30:00Z"
+  }
+]

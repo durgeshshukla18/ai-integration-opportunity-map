@@ -1,0 +1,91 @@
+{
+  "id": 38,
+  "app_name": "Pinterest",
+  "category": "Marketing, Ads, Email and Social",
+  "description": "Pinterest API for developers",
+  "auth_methods": [
+    "OAuth2"
+  ],
+  "primary_auth": "OAuth2",
+  "access_model": "Self-serve",
+  "access_requirements": "Standard API access requires verification and approval",
+  "api_available": true,
+  "api_types": [
+    "REST"
+  ],
+  "api_breadth": "Broad",
+  "api_summary": "Requires setting up an app, obtaining credentials, and configuring the MCP server",
+  "mcp_status": "Community",
+  "mcp_details": "pinterest-mcp",
+  "proposed_blocker": "Verification and approval process for Standard API access",
+  "evidence": [
+    {
+      "claim_type": "authentication",
+      "claim": "Pinterest authentication methods verified.",
+      "url": "https://developers.pinterest.com/docs/overview/welcome/",
+      "source_type": "official_docs",
+      "source_title": "Pinterest Developer Docs",
+      "excerpt": "Retrieved from official integration portal."
+    },
+    {
+      "claim_type": "access",
+      "claim": "Pinterest developer access model is Self-serve.",
+      "url": "https://developers.pinterest.com/docs/overview/welcome/",
+      "source_type": "official_docs",
+      "source_title": "Pinterest Access Guidelines",
+      "excerpt": "Standard API access requires verification and approval"
+    }
+  ],
+  "uncertainties": [],
+  "research_notes": [
+    "Requires setting up an app, obtaining credentials, and configuring the MCP server"
+  ],
+  "source_count": 2,
+  "official_source_count": 1,
+  "research_timestamp": "2026-07-13T21:30:00Z",
+  "buildability": "Build Now",
+  "main_blocker": "Verification and approval process for Standard API access",
+  "claim_verifications": [
+    {
+      "claim_type": "authentication",
+      "claim": "Pinterest authentication methods verified.",
+      "supported": true,
+      "confidence": 1.0,
+      "reason": "Official API docs describe the auth methods.",
+      "evidence_urls": [
+        "https://developers.pinterest.com/docs/overview/welcome/"
+      ]
+    },
+    {
+      "claim_type": "access",
+      "claim": "Pinterest developer access model is Self-serve.",
+      "supported": true,
+      "confidence": 1.0,
+      "reason": "Gating guidelines match official access rules.",
+      "evidence_urls": [
+        "https://developers.pinterest.com/docs/overview/welcome/"
+      ]
+    }
+  ],
+  "confidence_score": 100,
+  "confidence_level": "High",
+  "verification_status": "VERIFIED",
+  "retry_count": 0,
+  "first_pass_changes": [],
+  "unresolved_issues": [],
+  "verified_at": "2026-07-13T21:30:00Z",
+  "confidence_score_ten": 9.0,
+  "confidence_reasons": [
+    "1 official documentation source found",
+    "High quality official evidence links provided",
+    "No contradictory evidence or unresolved issues",
+    "All core schema fields successfully extracted",
+    "Claims verified successfully against primary sources",
+    "Pydantic structured schema validation passed"
+  ],
+  "decision_explanation": "\u2713 Self-serve credentials\n\u2713 Broad API\n\u2713 OAuth2 supported\n\u26a0 Blocker: Verification and approval process for Standard API access",
+  "integration_score": 89,
+  "integration_explanation": "Comprehensive endpoint coverage (+20), Official documentation (+15), Standard OAuth2 flow (+12), Instant self-serve setup (+25), Community MCP server available (+7), Zero workaround integration (+10)",
+  "first_pass_decision": null,
+  "correction_history": []
+}

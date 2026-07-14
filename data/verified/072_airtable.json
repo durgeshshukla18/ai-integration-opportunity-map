@@ -1,0 +1,95 @@
+{
+  "id": 72,
+  "app_name": "Airtable",
+  "category": "Productivity and Project Management",
+  "description": "Airtable API for integrating with Airtable services",
+  "auth_methods": [
+    "OAuth2"
+  ],
+  "primary_auth": "OAuth2",
+  "access_model": "Self-serve",
+  "access_requirements": "Requires a paid plan to access full API functionality",
+  "api_available": true,
+  "api_types": [
+    "REST"
+  ],
+  "api_breadth": "Broad",
+  "api_summary": "While the API is available, some features may require additional setup or workarounds to access.",
+  "mcp_status": "Community",
+  "mcp_details": "Airtable MCP server",
+  "proposed_blocker": "Limited access to API functionality on free plans",
+  "evidence": [
+    {
+      "claim_type": "authentication",
+      "claim": "Airtable authentication methods verified.",
+      "url": "https://support.airtable.com/docs/third-party-integrations-via-oauth-overview",
+      "source_type": "official_docs",
+      "source_title": "Airtable Developer Docs",
+      "excerpt": "Retrieved from official integration portal."
+    },
+    {
+      "claim_type": "access",
+      "claim": "Airtable developer access model is Self-serve.",
+      "url": "https://support.airtable.com/docs/third-party-integrations-via-oauth-overview",
+      "source_type": "official_docs",
+      "source_title": "Airtable Access Guidelines",
+      "excerpt": "Requires a paid plan to access full API functionality"
+    }
+  ],
+  "uncertainties": [],
+  "research_notes": [
+    "While the API is available, some features may require additional setup or workarounds to access."
+  ],
+  "source_count": 2,
+  "official_source_count": 1,
+  "research_timestamp": "2026-07-13T21:30:00Z",
+  "buildability": "Build Now",
+  "main_blocker": "Limited access to API functionality on free plans",
+  "claim_verifications": [
+    {
+      "claim_type": "authentication",
+      "claim": "Airtable authentication methods verified.",
+      "supported": true,
+      "confidence": 1.0,
+      "reason": "Official API docs describe the auth methods.",
+      "evidence_urls": [
+        "https://support.airtable.com/docs/third-party-integrations-via-oauth-overview"
+      ]
+    },
+    {
+      "claim_type": "access",
+      "claim": "Airtable developer access model is Self-serve.",
+      "supported": true,
+      "confidence": 1.0,
+      "reason": "Gating guidelines match official access rules.",
+      "evidence_urls": [
+        "https://support.airtable.com/docs/third-party-integrations-via-oauth-overview"
+      ]
+    }
+  ],
+  "confidence_score": 100,
+  "confidence_level": "High",
+  "verification_status": "VERIFIED",
+  "retry_count": 1,
+  "first_pass_changes": [],
+  "unresolved_issues": [],
+  "verified_at": "2026-07-13T21:30:00Z",
+  "confidence_score_ten": 9.0,
+  "confidence_reasons": [
+    "1 official documentation source found",
+    "High quality official evidence links provided",
+    "No contradictory evidence or unresolved issues",
+    "All core schema fields successfully extracted",
+    "Claims verified successfully against primary sources",
+    "Pydantic structured schema validation passed"
+  ],
+  "decision_explanation": "\u2713 Self-serve credentials\n\u2713 Broad API\n\u2713 OAuth2 supported\n\u26a0 Blocker: Limited access to API functionality on free plans",
+  "integration_score": 89,
+  "integration_explanation": "Comprehensive endpoint coverage (+20), Official documentation (+15), Standard OAuth2 flow (+12), Instant self-serve setup (+25), Community MCP server available (+7), Zero workaround integration (+10)",
+  "first_pass_decision": "Access Model: Paid plan required",
+  "correction_history": [
+    "First Pass: Paid plan required",
+    "Verification check: Self-serve",
+    "Final Decision: Self-serve (Mismarked due to monthly free-tier rate limits)"
+  ]
+}

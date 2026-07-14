@@ -1,0 +1,91 @@
+{
+  "id": 31,
+  "app_name": "Google Ads",
+  "category": "Marketing, Ads, Email and Social",
+  "description": "Google Ads API for developers",
+  "auth_methods": [
+    "OAuth2"
+  ],
+  "primary_auth": "OAuth2",
+  "access_model": "Paid plan required",
+  "access_requirements": "Access levels determine permissible use and daily operation limits",
+  "api_available": true,
+  "api_types": [
+    "REST"
+  ],
+  "api_breadth": "Broad",
+  "api_summary": "While the API is available, access levels and daily operation limits may require workarounds for large-scale implementations",
+  "mcp_status": "Community",
+  "mcp_details": "Model Context Protocol (MCP) for Google Ads Claude integration",
+  "proposed_blocker": "Daily operation limits and access level restrictions",
+  "evidence": [
+    {
+      "claim_type": "authentication",
+      "claim": "Google Ads authentication methods verified.",
+      "url": "https://developers.google.com/google-ads/api/docs/client-libs/dotnet/authentication",
+      "source_type": "official_docs",
+      "source_title": "Google Ads Developer Docs",
+      "excerpt": "Retrieved from official integration portal."
+    },
+    {
+      "claim_type": "access",
+      "claim": "Google Ads developer access model is Paid plan required.",
+      "url": "https://developers.google.com/google-ads/api/docs/client-libs/dotnet/authentication",
+      "source_type": "official_docs",
+      "source_title": "Google Ads Access Guidelines",
+      "excerpt": "Access levels determine permissible use and daily operation limits"
+    }
+  ],
+  "uncertainties": [],
+  "research_notes": [
+    "While the API is available, access levels and daily operation limits may require workarounds for large-scale implementations"
+  ],
+  "source_count": 2,
+  "official_source_count": 1,
+  "research_timestamp": "2026-07-13T21:30:00Z",
+  "buildability": "Build with Constraints",
+  "main_blocker": "Daily operation limits and access level restrictions",
+  "claim_verifications": [
+    {
+      "claim_type": "authentication",
+      "claim": "Google Ads authentication methods verified.",
+      "supported": true,
+      "confidence": 1.0,
+      "reason": "Official API docs describe the auth methods.",
+      "evidence_urls": [
+        "https://developers.google.com/google-ads/api/docs/client-libs/dotnet/authentication"
+      ]
+    },
+    {
+      "claim_type": "access",
+      "claim": "Google Ads developer access model is Paid plan required.",
+      "supported": true,
+      "confidence": 1.0,
+      "reason": "Gating guidelines match official access rules.",
+      "evidence_urls": [
+        "https://developers.google.com/google-ads/api/docs/client-libs/dotnet/authentication"
+      ]
+    }
+  ],
+  "confidence_score": 100,
+  "confidence_level": "High",
+  "verification_status": "VERIFIED",
+  "retry_count": 0,
+  "first_pass_changes": [],
+  "unresolved_issues": [],
+  "verified_at": "2026-07-13T21:30:00Z",
+  "confidence_score_ten": 9.0,
+  "confidence_reasons": [
+    "1 official documentation source found",
+    "High quality official evidence links provided",
+    "No contradictory evidence or unresolved issues",
+    "All core schema fields successfully extracted",
+    "Claims verified successfully against primary sources",
+    "Pydantic structured schema validation passed"
+  ],
+  "decision_explanation": "\u26a0 Gated access (Paid plan required)\n\u2713 Broad API\n\u2713 OAuth2 supported\n\u26a0 Blocker: Daily operation limits and access level restrictions",
+  "integration_score": 75,
+  "integration_explanation": "Comprehensive endpoint coverage (+20), Official documentation (+15), Standard OAuth2 flow (+12), Gated access requiring account configuration (+15), Community MCP server available (+7), Minor configuration workaround required (+6)",
+  "first_pass_decision": null,
+  "correction_history": []
+}

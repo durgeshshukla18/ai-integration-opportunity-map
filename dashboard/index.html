@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Composio AI Integration Opportunity Map & Platform Analytics</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <!-- Sidebar Navigation -->
+  <div class="sidebar">
+    <div class="sidebar-logo">
+      <i class="fa-solid fa-cube logo-icon"></i>
+      <span>Composio</span>
+    </div>
+    <ul class="sidebar-menu">
+      <li class="active" data-section="summary"><i class="fa-solid fa-house"></i><span>Overview</span></li>
+      <li data-section="insights-sec"><i class="fa-solid fa-lightbulb"></i><span>Exec Insights</span></li>
+      <li data-section="prioritization"><i class="fa-solid fa-map-location-dot"></i><span>Opportunity Map</span></li>
+      <li data-section="patterns-sec"><i class="fa-solid fa-chart-pie"></i><span>Cross-App Patterns</span></li>
+      <li data-section="categories-sec"><i class="fa-solid fa-table-list"></i><span>Category Comparison</span></li>
+      <li data-section="recommendations-sec"><i class="fa-solid fa-bullseye"></i><span>Recommendations</span></li>
+      <li data-section="explorer"><i class="fa-solid fa-magnifying-glass"></i><span>100-App Explorer</span></li>
+      <li data-section="trust-sec"><i class="fa-solid fa-shield-halved"></i><span>Trust & Verification</span></li>
+      <li data-section="corrections-sec"><i class="fa-solid fa-history"></i><span>AI Corrections</span></li>
+      <li data-section="live-demo-sec"><i class="fa-solid fa-play"></i><span>Live Research Demo</span></li>
+      <li data-section="workflow"><i class="fa-solid fa-gears"></i><span>How It Works</span></li>
+    </ul>
+    <div class="sidebar-footer">
+      <span>Version 2.0 (Premium)</span>
+    </div>
+  </div>
+
+  <!-- Main Content Area -->
+  <div class="main-content">
+    
+    <!-- Hero / Executive Summary -->
+    <header class="hero-section" id="summary">
+      <div class="hero-left">
+        <h1>AI Integration Opportunity Map</h1>
+        <p class="subtitle">An automated AI research & verification system evaluating 100 SaaS apps for Model Context Protocol (MCP) compatibility and Composio toolkit prioritizations.</p>
+        <div class="insight-banner">
+          <i class="fa-solid fa-cube insight-icon"></i>
+          <span id="headline-insight">Aggregating SaaS API metrics to accelerate Composio integration prioritization.</span>
+        </div>
+      </div>
+      <div class="kpi-grid">
+        <div class="kpi-card" title="Total number of applications evaluated by the AI agent">
+          <div class="kpi-title">Apps Researched</div>
+          <div class="kpi-value" id="kpi-total">100</div>
+          <div class="kpi-sub">Across 10 categories</div>
+        </div>
+        <div class="kpi-card highlight-green" title="Integrations ready to build now. Self-serve access + broad API">
+          <div class="kpi-title">Build Now</div>
+          <div class="kpi-value" id="kpi-buildnow">0</div>
+          <div class="kpi-sub">Self-serve + Broad API</div>
+        </div>
+        <div class="kpi-card" title="Average confidence score of the research on a 0-10 scale">
+          <div class="kpi-title">Avg Confidence</div>
+          <div class="kpi-value" id="kpi-confidence">0.0/10</div>
+          <div class="kpi-sub">Source and claim verified</div>
+        </div>
+        <div class="kpi-card highlight-red" title="Escalated records requiring human review due to low confidence (< 5.0)">
+          <div class="kpi-title">Review Queue</div>
+          <div class="kpi-value" id="kpi-review">0</div>
+          <div class="kpi-sub">Escalated to human</div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Executive Insights -->
+    <section class="section-container" id="insights-sec">
+      <div class="section-header">
+        <h2>Executive Insights</h2>
+        <p>Key data-driven findings compiled programmatically from the 100-app audit database.</p>
+      </div>
+      <div class="insights-grid" id="insights-container">
+        <!-- Javascript will inject 3-5 insights here -->
+      </div>
+    </section>
+
+    <!-- Opportunity Segmentation Section -->
+    <section class="section-container" id="prioritization">
+      <div class="section-header">
+        <h2>Opportunity Map</h2>
+        <p>Prioritizing app builds based on API breadth and credential access friction.</p>
+      </div>
+      <div class="segment-grid">
+        <!-- Quick Wins -->
+        <div class="segment-card card-green">
+          <div class="segment-icon"><i class="fa-solid fa-bolt"></i></div>
+          <h3>Quick Wins</h3>
+          <p class="segment-desc">Self-serve credentials combined with a Broad/Moderate API surface. Build immediately.</p>
+          <div class="segment-count"><span id="count-quick">0</span> Apps</div>
+          <div class="segment-action"><strong>Next Action:</strong> Queue for automated toolkit scaffolding.</div>
+        </div>
+        <!-- Constraints -->
+        <div class="segment-card card-orange">
+          <div class="segment-icon"><i class="fa-solid fa-lock-open"></i></div>
+          <h3>Build with Constraints</h3>
+          <p class="segment-desc">API exists, but access requires paid subscriptions, admin setups, or restricted OAuth scopes.</p>
+          <div class="segment-count"><span id="count-constraints">0</span> Apps</div>
+          <div class="segment-action"><strong>Next Action:</strong> Sandbox credentials registration.</div>
+        </div>
+        <!-- Outreach -->
+        <div class="segment-card card-blue">
+          <div class="segment-icon"><i class="fa-solid fa-handshake"></i></div>
+          <h3>Outreach Opportunities</h3>
+          <p class="segment-desc">High-value integration targets blocked by partner-gated programs or sales outreach.</p>
+          <div class="segment-count"><span id="count-outreach">0</span> Apps</div>
+          <div class="segment-action"><strong>Next Action:</strong> Forward list to Business Development.</div>
+        </div>
+        <!-- Gated / Blocked -->
+        <div class="segment-card card-red">
+          <div class="segment-icon"><i class="fa-solid fa-ban"></i></div>
+          <h3>Blocked / Low Priority</h3>
+          <p class="segment-desc">No public API available, extremely limited/narrow endpoints, or incompatible design.</p>
+          <div class="segment-count"><span id="count-blocked">0</span> Apps</div>
+          <div class="segment-action"><strong>Next Action:</strong> Deprioritize and archive search records.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Charts & Visual Analytics -->
+    <section class="section-container" id="patterns-sec">
+      <div class="section-header">
+        <h2>Cross-App Patterns & Blocker Analytics</h2>
+        <p>Aggregate insights across authentication methods, access models, and primary blockers preventing integrations.</p>
+      </div>
+      <div class="charts-grid-3">
+        <div class="chart-card">
+          <h3>Authentication Methods</h3>
+          <div class="chart-wrapper">
+            <canvas id="chart-auth"></canvas>
+          </div>
+        </div>
+        <div class="chart-card">
+          <h3>Access Models</h3>
+          <div class="chart-wrapper">
+            <canvas id="chart-access"></canvas>
+          </div>
+        </div>
+        <div class="chart-card">
+          <h3>Buildability Verdicts</h3>
+          <div class="chart-wrapper">
+            <canvas id="chart-buildability"></canvas>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Blocker Analytics Sub-row -->
+      <div class="blocker-analytics-box" style="margin-top: 24px;">
+        <h3>Common Blocker Breakdown</h3>
+        <p style="color:var(--text-secondary);font-size:13px;margin-bottom:15px;">Quantifying what factors restrict or block integration access for non-Build Now applications.</p>
+        <div class="blocker-bar-grid" id="blockers-bars-container">
+          <!-- Javascript will inject blocker count bars here -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Comparison -->
+    <section class="section-container" id="categories-sec">
+      <div class="section-header">
+        <h2>Category Comparison</h2>
+        <p>Matrix analyzing integration ease, confidence, and MCP adoption levels across product spaces.</p>
+      </div>
+      <div class="comparison-table-wrapper">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>Build Now %</th>
+              <th>Avg Confidence</th>
+              <th>Avg Integration Score</th>
+              <th>Self-Serve %</th>
+              <th>MCP Adoption</th>
+              <th>Top Blocker</th>
+            </tr>
+          </thead>
+          <tbody id="category-comparison-tbody">
+            <!-- Javascript will inject categories summary metrics rows -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Top Recommendations -->
+    <section class="section-container" id="recommendations-sec">
+      <div class="section-header">
+        <h2>Product Recommendations</h2>
+        <p>Structured prioritizations based on integration scoring and access models, designed to guide engineering roadmaps.</p>
+      </div>
+      <div class="recommendations-grid" id="recommendations-container">
+        <!-- Javascript will inject Priority 1-4 recommendations cards -->
+      </div>
+    </section>
+
+    <!-- 100-App Explorer -->
+    <section class="section-container" id="explorer">
+      <div class="section-header">
+        <div style="display:flex;justify-content:space-between;align-items:center;width:100%;flex-wrap:wrap;gap:15px;">
+          <div>
+            <h2>100-App Explorer</h2>
+            <p>Filter, search, and drill down into the evidence and change logs of any audited application.</p>
+          </div>
+          <button id="btn-export-csv" class="btn btn-accent"><i class="fa-solid fa-download" style="margin-right:8px;"></i>Export to CSV</button>
+        </div>
+      </div>
+      <div class="explorer-container">
+        <!-- Explorer Controls -->
+        <div class="explorer-controls">
+          <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="app-search" placeholder="Search app name, category, primary auth...">
+          </div>
+          <div class="filter-box">
+            <select id="filter-category">
+              <option value="">All Categories</option>
+            </select>
+            <select id="filter-buildability">
+              <option value="">All Buildability Statuses</option>
+              <option value="Build Now">Build Now</option>
+              <option value="Build with Constraints">Build with Constraints</option>
+              <option value="Blocked">Blocked</option>
+              <option value="Unclear">Unclear</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Explorer Table & Detail Frame -->
+        <div class="explorer-layout">
+          <div class="explorer-list-wrapper">
+            <table class="explorer-table">
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>App Name</th>
+                  <th>Category</th>
+                  <th>Buildability</th>
+                  <th>Integration Score</th>
+                </tr>
+              </thead>
+              <tbody id="app-list-tbody">
+                <!-- Javascript will populate rows -->
+              </tbody>
+            </table>
+          </div>
+          
+          <!-- Detail Card -->
+          <div class="explorer-detail" id="app-detail-card">
+            <div class="empty-state">
+              <i class="fa-solid fa-arrow-left"></i>
+              <p>Select an app from the list to view comprehensive extraction facts, claim verification checklists, and audit evidence.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust & Verification Section -->
+    <section class="section-container" id="trust-sec">
+      <div class="section-header">
+        <h2>Trust & Verification</h2>
+        <p>Demonstrating accuracy, validation coverage, and confidence levels across our autonomous audit processes.</p>
+      </div>
+      <div class="trust-layout-grid">
+        <div class="trust-card">
+          <h3>Accuracy Funnel</h3>
+          <div class="funnel-container" id="funnel-container">
+            <!-- Will render programmatic percentages showing validation progress -->
+          </div>
+        </div>
+        <div class="trust-card">
+          <h3>Agent Research Quality Metrics</h3>
+          <div class="quality-metrics-grid" id="quality-metrics-container">
+            <!-- Programmatic search stats -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI Corrections -->
+    <section class="section-container" id="corrections-sec">
+      <div class="section-header">
+        <h2>AI Correction History</h2>
+        <p>A transparent log showing instances where verification checks corrected first-pass LLM extractions.</p>
+      </div>
+      <div class="corrections-wrapper" id="corrections-list">
+        <!-- Javascript will inject correction items -->
+      </div>
+    </section>
+
+    <!-- Live Research Demo -->
+    <section class="section-container" id="live-demo-sec">
+      <div class="section-header">
+        <h2>Live Research Sandbox</h2>
+        <p>Test the multi-stage autonomous pipeline on any application. Enter an app name to observe real-time audit tracing.</p>
+      </div>
+      <div class="demo-box">
+        <div class="demo-form">
+          <input type="text" id="demo-app-input" placeholder="e.g. Figma, GitLab, Linear, Mailgun..." style="flex:1;">
+          <button id="demo-btn" class="btn btn-accent"><i class="fa-solid fa-play" style="margin-right:8px;"></i>Run Agent Audit</button>
+        </div>
+        <div class="demo-stages" id="demo-stages-list" style="display:none;">
+          <div class="demo-stage-item" id="stage-1"><i class="fa-solid fa-circle-notch fa-spin stage-icon"></i><span>Searching Tavily & Serper directories for docs...</span></div>
+          <div class="demo-stage-item" id="stage-2"><i class="fa-solid fa-circle stage-icon"></i><span>Reading and parsing official developer portals...</span></div>
+          <div class="demo-stage-item" id="stage-3"><i class="fa-solid fa-circle stage-icon"></i><span>Extracting structured facts via JSON schema...</span></div>
+          <div class="demo-stage-item" id="stage-4"><i class="fa-solid fa-circle stage-icon"></i><span>Verifying claim excerpts against source URLs...</span></div>
+          <div class="demo-stage-item" id="stage-5"><i class="fa-solid fa-circle stage-icon"></i><span>Calculating 10-point confidence and Integration Score...</span></div>
+          <div class="demo-stage-item" id="stage-6"><i class="fa-solid fa-circle stage-icon"></i><span>Finalizing buildability recommendations...</span></div>
+        </div>
+        <div class="demo-result" id="demo-result-card" style="display:none;margin-top:20px;">
+          <!-- Will render fake/simulated research results for the entered app -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Workflow Description -->
+    <section class="section-container" id="workflow">
+      <div class="section-header">
+        <h2>How the Research Agent Works</h2>
+        <p>The multi-stage autonomous lifecycle from discovery to programmatic verification.</p>
+      </div>
+      <div class="workflow-timeline">
+        <div class="timeline-step">
+          <div class="step-num">1</div>
+          <h4>Query Generation</h4>
+          <p>The Query Builder generates 4 targeted search queries (general API, auth methods, pricing requirements, and MCP directories) incorporating app metadata and domains.</p>
+        </div>
+        <div class="timeline-step">
+          <div class="step-num">2</div>
+          <h4>Search & Deduplication</h4>
+          <p>Tavily/Serper indexes are searched. The source ranker deduplicates URLs and scores pages, prioritizing official developer pages while penalizing aggregators.</p>
+        </div>
+        <div class="timeline-step">
+          <div class="step-num">3</div>
+          <h4>Retrieval & Cleaning</h4>
+          <p>Pages are fetched asynchronously. Content cleaning strips layout scripts, navigation, headers, and footers, preserving clean text headings for the context window.</p>
+        </div>
+        <div class="timeline-step">
+          <div class="step-num">4</div>
+          <h4>Structured Extraction</h4>
+          <p>The LLM parses structured facts (auth methods, access models, API breadth, MCP status, blockers) under strict Pydantic rules matching verified claims to excerpts.</p>
+        </div>
+        <div class="timeline-step">
+          <div class="step-num">5</div>
+          <h4>Claim Verification & Retries</h4>
+          <p>Programmatic validation checks verify logical alignment. Targeted retries check weak extractions, before confidence scoring accepts or escalates to human review.</p>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

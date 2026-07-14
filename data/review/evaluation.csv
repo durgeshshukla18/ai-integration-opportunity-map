@@ -1,0 +1,501 @@
+app_id,app_name,category,field,first_pass_value,final_pipeline_value,human_value,first_pass_status,final_status,notes,evidence_url
+64,Cloudflare,"Developer, Infra and Data platforms",auth_methods,"Token, OAuth2","Token, OAuth2",,,,,https://developers.cloudflare.com/api/
+64,Cloudflare,"Developer, Infra and Data platforms",access_model,Self-serve,Self-serve,,,,,https://developers.cloudflare.com/api/
+64,Cloudflare,"Developer, Infra and Data platforms",api_available,True,True,,,,,https://developers.cloudflare.com/api/
+64,Cloudflare,"Developer, Infra and Data platforms",mcp_status,Community,Community,,,,,https://developers.cloudflare.com/api/
+64,Cloudflare,"Developer, Infra and Data platforms",proposed_blocker,None,None,,,,,https://developers.cloudflare.com/api/
+17,Plain,Support and Helpdesk,auth_methods,"API Key, Token","API Key, Token",,,,,https://www.plain.com/docs/customer-cards/protocol
+17,Plain,Support and Helpdesk,access_model,Self-serve,Self-serve,,,,,https://www.plain.com/docs/customer-cards/protocol
+17,Plain,Support and Helpdesk,api_available,True,True,,,,,https://www.plain.com/docs/customer-cards/protocol
+17,Plain,Support and Helpdesk,mcp_status,None found,None found,,,,,https://www.plain.com/docs/customer-cards/protocol
+17,Plain,Support and Helpdesk,proposed_blocker,None,None,,,,,https://www.plain.com/docs/customer-cards/protocol
+22,Twilio,Communications and Messaging,auth_methods,"Basic Auth, API Key, Token","Basic Auth, API Key, Token",,,,,https://www.twilio.com/docs/iam/api/authtoken
+22,Twilio,Communications and Messaging,access_model,Self-serve,Self-serve,,,,,https://www.twilio.com/docs/iam/api/authtoken
+22,Twilio,Communications and Messaging,api_available,True,True,,,,,https://www.twilio.com/docs/iam/api/authtoken
+22,Twilio,Communications and Messaging,mcp_status,Community,Community,,,,,https://www.twilio.com/docs/iam/api/authtoken
+22,Twilio,Communications and Messaging,proposed_blocker,None,None,,,,,https://www.twilio.com/docs/iam/api/authtoken
+54,MrScraper,"Data, SEO and Scraping",auth_methods,API Key,API Key,,,,,https://docs.mrscraper.com/docs/api/error-handling
+54,MrScraper,"Data, SEO and Scraping",access_model,Paid plan required,Paid plan required,,,,,https://docs.mrscraper.com/docs/api/error-handling
+54,MrScraper,"Data, SEO and Scraping",api_available,True,True,,,,,https://docs.mrscraper.com/docs/api/error-handling
+54,MrScraper,"Data, SEO and Scraping",mcp_status,Community,Community,,,,,https://docs.mrscraper.com/docs/api/error-handling
+54,MrScraper,"Data, SEO and Scraping",proposed_blocker,None,None,,,,,https://docs.mrscraper.com/docs/api/error-handling
+43,BigCommerce,Ecommerce,auth_methods,"API Key, Token","API Key, Token",,,,,https://developer-center-bigcommerce-dx.vercel.app/docs/start/authentication/graphql-storefront
+43,BigCommerce,Ecommerce,access_model,Self-serve,Self-serve,,,,,https://developer-center-bigcommerce-dx.vercel.app/docs/start/authentication/graphql-storefront
+43,BigCommerce,Ecommerce,api_available,True,True,,,,,https://developer-center-bigcommerce-dx.vercel.app/docs/start/authentication/graphql-storefront
+43,BigCommerce,Ecommerce,mcp_status,Community,Community,,,,,https://developer-center-bigcommerce-dx.vercel.app/docs/start/authentication/graphql-storefront
+43,BigCommerce,Ecommerce,proposed_blocker,None,None,,,,,https://developer-center-bigcommerce-dx.vercel.app/docs/start/authentication/graphql-storefront
+100,Grain,"AI, Research and Media-native",auth_methods,OAuth2,OAuth2,,,,,https://docs.runmorph.dev/connectors/grain
+100,Grain,"AI, Research and Media-native",access_model,Self-serve,Self-serve,,,,,https://docs.runmorph.dev/connectors/grain
+100,Grain,"AI, Research and Media-native",api_available,True,True,,,,,https://docs.runmorph.dev/connectors/grain
+100,Grain,"AI, Research and Media-native",mcp_status,None found,None found,,,,,https://docs.runmorph.dev/connectors/grain
+100,Grain,"AI, Research and Media-native",proposed_blocker,No native MCP support,No native MCP support,,,,,https://docs.runmorph.dev/connectors/grain
+19,Gorgias,Support and Helpdesk,auth_methods,"API Key, Other","API Key, Other",,,,,https://developers.gorgias.com/reference/introduction
+19,Gorgias,Support and Helpdesk,access_model,Paid plan required,Paid plan required,,,,,https://developers.gorgias.com/reference/introduction
+19,Gorgias,Support and Helpdesk,api_available,True,True,,,,,https://developers.gorgias.com/reference/introduction
+19,Gorgias,Support and Helpdesk,mcp_status,Community,Community,,,,,https://developers.gorgias.com/reference/introduction
+19,Gorgias,Support and Helpdesk,proposed_blocker,None,None,,,,,https://developers.gorgias.com/reference/introduction
+98,Mermaid CLI,"AI, Research and Media-native",auth_methods,Other,Other,,,,,https://github.com/rtuin/mcp-mermaid-validator
+98,Mermaid CLI,"AI, Research and Media-native",access_model,Self-serve,Self-serve,,,,,https://github.com/rtuin/mcp-mermaid-validator
+98,Mermaid CLI,"AI, Research and Media-native",api_available,True,True,,,,,https://github.com/rtuin/mcp-mermaid-validator
+98,Mermaid CLI,"AI, Research and Media-native",mcp_status,Community,Community,,,,,https://github.com/rtuin/mcp-mermaid-validator
+98,Mermaid CLI,"AI, Research and Media-native",proposed_blocker,None,None,,,,,https://github.com/rtuin/mcp-mermaid-validator
+45,Magento (Adobe Commerce),Ecommerce,auth_methods,"OAuth2, Token","OAuth2, Token",,,,,https://developer.adobe.com/commerce/php/module-reference/module-integration
+45,Magento (Adobe Commerce),Ecommerce,access_model,Self-serve,Self-serve,,,,,https://developer.adobe.com/commerce/php/module-reference/module-integration
+45,Magento (Adobe Commerce),Ecommerce,api_available,True,True,,,,,https://developer.adobe.com/commerce/php/module-reference/module-integration
+45,Magento (Adobe Commerce),Ecommerce,mcp_status,Community,Community,,,,,https://developer.adobe.com/commerce/php/module-reference/module-integration
+45,Magento (Adobe Commerce),Ecommerce,proposed_blocker,None,None,,,,,https://developer.adobe.com/commerce/php/module-reference/module-integration
+65,Supabase,"Developer, Infra and Data platforms",auth_methods,OAuth2,OAuth2,,,,,https://supabase.com/docs/guides/integrations/partner-integration-guide
+65,Supabase,"Developer, Infra and Data platforms",access_model,Self-serve,Self-serve,,,,,https://supabase.com/docs/guides/integrations/partner-integration-guide
+65,Supabase,"Developer, Infra and Data platforms",api_available,True,True,,,,,https://supabase.com/docs/guides/integrations/partner-integration-guide
+65,Supabase,"Developer, Infra and Data platforms",mcp_status,Community,Community,,,,,https://supabase.com/docs/guides/integrations/partner-integration-guide
+65,Supabase,"Developer, Infra and Data platforms",proposed_blocker,None,None,,,,,https://supabase.com/docs/guides/integrations/partner-integration-guide
+99,YouTube Transcript,"AI, Research and Media-native",auth_methods,"API Key, OAuth2","API Key, OAuth2",,,,,https://scority.ai/docs/authentication
+99,YouTube Transcript,"AI, Research and Media-native",access_model,Paid plan required,Paid plan required,,,,,https://scority.ai/docs/authentication
+99,YouTube Transcript,"AI, Research and Media-native",api_available,True,True,,,,,https://scority.ai/docs/authentication
+99,YouTube Transcript,"AI, Research and Media-native",mcp_status,Community,Community,,,,,https://scority.ai/docs/authentication
+99,YouTube Transcript,"AI, Research and Media-native",proposed_blocker,None,None,,,,,https://scority.ai/docs/authentication
+5,Twenty,CRM and Sales,auth_methods,API Key,API Key,,,,,https://twentyhq-twenty.mintlify.app/developers/api/sdk
+5,Twenty,CRM and Sales,access_model,Paid plan required,Paid plan required,,,,,https://twentyhq-twenty.mintlify.app/developers/api/sdk
+5,Twenty,CRM and Sales,api_available,True,True,,,,,https://twentyhq-twenty.mintlify.app/developers/api/sdk
+5,Twenty,CRM and Sales,mcp_status,Community,Community,,,,,https://twentyhq-twenty.mintlify.app/developers/api/sdk
+5,Twenty,CRM and Sales,proposed_blocker,None,None,,,,,https://twentyhq-twenty.mintlify.app/developers/api/sdk
+86,QuickBooks,Finance and Fintech,auth_methods,OAuth2,OAuth2,,,,,https://developer.intuit.com/app/developer/qbo/docs/get-started/start-developing-your-app
+86,QuickBooks,Finance and Fintech,access_model,Self-serve,Self-serve,,,,,https://developer.intuit.com/app/developer/qbo/docs/get-started/start-developing-your-app
+86,QuickBooks,Finance and Fintech,api_available,True,True,,,,,https://developer.intuit.com/app/developer/qbo/docs/get-started/start-developing-your-app
+86,QuickBooks,Finance and Fintech,mcp_status,Community,Community,,,,,https://developer.intuit.com/app/developer/qbo/docs/get-started/start-developing-your-app
+86,QuickBooks,Finance and Fintech,proposed_blocker,None,None,,,,,https://developer.intuit.com/app/developer/qbo/docs/get-started/start-developing-your-app
+9,Copper,CRM and Sales,auth_methods,"OAuth2, API Key","OAuth2, API Key",,,,,https://developer.copper.com/account-and-users/fetch-api-user.html
+9,Copper,CRM and Sales,access_model,Paid plan required,Paid plan required,,,,,https://developer.copper.com/account-and-users/fetch-api-user.html
+9,Copper,CRM and Sales,api_available,True,True,,,,,https://developer.copper.com/account-and-users/fetch-api-user.html
+9,Copper,CRM and Sales,mcp_status,None found,None found,,,,,https://developer.copper.com/account-and-users/fetch-api-user.html
+9,Copper,CRM and Sales,proposed_blocker,Rate limits and authentication requirements,Rate limits and authentication requirements,,,,,https://developer.copper.com/account-and-users/fetch-api-user.html
+62,Vercel,"Developer, Infra and Data platforms",auth_methods,"Token, Other","Token, Other",,,,,https://vercel.com/docs/connect/concepts/authentication
+62,Vercel,"Developer, Infra and Data platforms",access_model,Paid plan required,Paid plan required,,,,,https://vercel.com/docs/connect/concepts/authentication
+62,Vercel,"Developer, Infra and Data platforms",api_available,True,True,,,,,https://vercel.com/docs/connect/concepts/authentication
+62,Vercel,"Developer, Infra and Data platforms",mcp_status,Community,Community,,,,,https://vercel.com/docs/connect/concepts/authentication
+62,Vercel,"Developer, Infra and Data platforms",proposed_blocker,None,None,,,,,https://vercel.com/docs/connect/concepts/authentication
+13,Freshdesk,Support and Helpdesk,auth_methods,"API Key, Basic Auth","API Key, Basic Auth",,,,,https://www.freshworks.com/freshdesk/api/users/
+13,Freshdesk,Support and Helpdesk,access_model,Self-serve,Self-serve,,,,,https://www.freshworks.com/freshdesk/api/users/
+13,Freshdesk,Support and Helpdesk,api_available,True,True,,,,,https://www.freshworks.com/freshdesk/api/users/
+13,Freshdesk,Support and Helpdesk,mcp_status,Community,Community,,,,,https://www.freshworks.com/freshdesk/api/users/
+13,Freshdesk,Support and Helpdesk,proposed_blocker,None,None,,,,,https://www.freshworks.com/freshdesk/api/users/
+75,Asana,Productivity and Project Management,auth_methods,"OAuth2, Token","OAuth2, Token",,,,,https://developers.asana.com/docs/quick-start
+75,Asana,Productivity and Project Management,access_model,Self-serve,Self-serve,,,,,https://developers.asana.com/docs/quick-start
+75,Asana,Productivity and Project Management,api_available,True,True,,,,,https://developers.asana.com/docs/quick-start
+75,Asana,Productivity and Project Management,mcp_status,Community,Community,,,,,https://developers.asana.com/docs/quick-start
+75,Asana,Productivity and Project Management,proposed_blocker,None,None,,,,,https://developers.asana.com/docs/quick-start
+83,Binance,Finance and Fintech,auth_methods,"API Key, Other","API Key, Other",,,,,https://github.com/binance/binance-official-api-docs
+83,Binance,Finance and Fintech,access_model,Self-serve,Self-serve,,,,,https://github.com/binance/binance-official-api-docs
+83,Binance,Finance and Fintech,api_available,True,True,,,,,https://github.com/binance/binance-official-api-docs
+83,Binance,Finance and Fintech,mcp_status,Community,Community,,,,,https://github.com/binance/binance-official-api-docs
+83,Binance,Finance and Fintech,proposed_blocker,None,None,,,,,https://github.com/binance/binance-official-api-docs
+23,Zoho Cliq,Communications and Messaging,auth_methods,OAuth2,OAuth2,,,,,https://www.zoho.com/cliq/help/restapi/v3/oascliq/
+23,Zoho Cliq,Communications and Messaging,access_model,Paid plan required,Paid plan required,,,,,https://www.zoho.com/cliq/help/restapi/v3/oascliq/
+23,Zoho Cliq,Communications and Messaging,api_available,True,True,,,,,https://www.zoho.com/cliq/help/restapi/v3/oascliq/
+23,Zoho Cliq,Communications and Messaging,mcp_status,Community,Community,,,,,https://www.zoho.com/cliq/help/restapi/v3/oascliq/
+23,Zoho Cliq,Communications and Messaging,proposed_blocker,None,None,,,,,https://www.zoho.com/cliq/help/restapi/v3/oascliq/
+59,Waterfall.io,"Data, SEO and Scraping",auth_methods,API Key,API Key,,,,,https://docs.waterfall.io/v1/errors
+59,Waterfall.io,"Data, SEO and Scraping",access_model,Paid plan required,Paid plan required,,,,,https://docs.waterfall.io/v1/errors
+59,Waterfall.io,"Data, SEO and Scraping",api_available,True,True,,,,,https://docs.waterfall.io/v1/errors
+59,Waterfall.io,"Data, SEO and Scraping",mcp_status,None found,None found,,,,,https://docs.waterfall.io/v1/errors
+59,Waterfall.io,"Data, SEO and Scraping",proposed_blocker,Enterprise feature requirement,Enterprise feature requirement,,,,,https://docs.waterfall.io/v1/errors
+51,DataForSEO,"Data, SEO and Scraping",auth_methods,"Basic Auth, OAuth2","Basic Auth, OAuth2",,,,,https://docs.dataforseo.com/v2/auth/
+51,DataForSEO,"Data, SEO and Scraping",access_model,Paid plan required,Paid plan required,,,,,https://docs.dataforseo.com/v2/auth/
+51,DataForSEO,"Data, SEO and Scraping",api_available,True,True,,,,,https://docs.dataforseo.com/v2/auth/
+51,DataForSEO,"Data, SEO and Scraping",mcp_status,Community,Community,,,,,https://docs.dataforseo.com/v2/auth/
+51,DataForSEO,"Data, SEO and Scraping",proposed_blocker,OAuth authentication and connection setup,OAuth authentication and connection setup,,,,,https://docs.dataforseo.com/v2/auth/
+49,Amazon Selling Partner,Ecommerce,auth_methods,OAuth2,OAuth2,,,,,https://developer-docs.amazon.com/sp-api/docs/what-is-the-selling-partner-api
+49,Amazon Selling Partner,Ecommerce,access_model,Paid plan required,Paid plan required,,,,,https://developer-docs.amazon.com/sp-api/docs/what-is-the-selling-partner-api
+49,Amazon Selling Partner,Ecommerce,api_available,True,True,,,,,https://developer-docs.amazon.com/sp-api/docs/what-is-the-selling-partner-api
+49,Amazon Selling Partner,Ecommerce,mcp_status,Community,Community,,,,,https://developer-docs.amazon.com/sp-api/docs/what-is-the-selling-partner-api
+49,Amazon Selling Partner,Ecommerce,proposed_blocker,Rate limiting and authorization requirements,Rate limiting and authorization requirements,,,,,https://developer-docs.amazon.com/sp-api/docs/what-is-the-selling-partner-api
+25,Pumble,Communications and Messaging,auth_methods,API Key,API Key,,,,,https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/
+25,Pumble,Communications and Messaging,access_model,Self-serve,Self-serve,,,,,https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/
+25,Pumble,Communications and Messaging,api_available,True,True,,,,,https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/
+25,Pumble,Communications and Messaging,mcp_status,Community,Community,,,,,https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/
+25,Pumble,Communications and Messaging,proposed_blocker,None,None,,,,,https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/
+55,Apify,"Data, SEO and Scraping",auth_methods,"OAuth2, API Key, Token","OAuth2, API Key, Token",,,,,https://docs.apify.com/platform/integrations/mcp-connectors
+55,Apify,"Data, SEO and Scraping",access_model,Self-serve,Self-serve,,,,,https://docs.apify.com/platform/integrations/mcp-connectors
+55,Apify,"Data, SEO and Scraping",api_available,True,True,,,,,https://docs.apify.com/platform/integrations/mcp-connectors
+55,Apify,"Data, SEO and Scraping",mcp_status,Community,Community,,,,,https://docs.apify.com/platform/integrations/mcp-connectors
+55,Apify,"Data, SEO and Scraping",proposed_blocker,None,None,,,,,https://docs.apify.com/platform/integrations/mcp-connectors
+87,Xero,Finance and Fintech,auth_methods,OAuth2,OAuth2,,,,,https://github.com/XeroAPI/xero-python
+87,Xero,Finance and Fintech,access_model,Paid plan required,Paid plan required,,,,,https://github.com/XeroAPI/xero-python
+87,Xero,Finance and Fintech,api_available,True,True,,,,,https://github.com/XeroAPI/xero-python
+87,Xero,Finance and Fintech,mcp_status,Community,Community,,,,,https://github.com/XeroAPI/xero-python
+87,Xero,Finance and Fintech,proposed_blocker,Paid subscription requirement,Paid subscription requirement,,,,,https://github.com/XeroAPI/xero-python
+35,Mailchimp,"Marketing, Ads, Email and Social",auth_methods,"OAuth2, API Key","OAuth2, API Key",,,,,https://mailchimp.com/developer/marketing/docs/methods-parameters/
+35,Mailchimp,"Marketing, Ads, Email and Social",access_model,Self-serve,Self-serve,,,,,https://mailchimp.com/developer/marketing/docs/methods-parameters/
+35,Mailchimp,"Marketing, Ads, Email and Social",api_available,True,True,,,,,https://mailchimp.com/developer/marketing/docs/methods-parameters/
+35,Mailchimp,"Marketing, Ads, Email and Social",mcp_status,Community,Community,,,,,https://mailchimp.com/developer/marketing/docs/methods-parameters/
+35,Mailchimp,"Marketing, Ads, Email and Social",proposed_blocker,None,None,,,,,https://mailchimp.com/developer/marketing/docs/methods-parameters/
+38,Pinterest,"Marketing, Ads, Email and Social",auth_methods,OAuth2,OAuth2,,,,,https://developers.pinterest.com/docs/overview/welcome/
+38,Pinterest,"Marketing, Ads, Email and Social",access_model,Self-serve,Self-serve,,,,,https://developers.pinterest.com/docs/overview/welcome/
+38,Pinterest,"Marketing, Ads, Email and Social",api_available,True,True,,,,,https://developers.pinterest.com/docs/overview/welcome/
+38,Pinterest,"Marketing, Ads, Email and Social",mcp_status,Community,Community,,,,,https://developers.pinterest.com/docs/overview/welcome/
+38,Pinterest,"Marketing, Ads, Email and Social",proposed_blocker,Verification and approval process for Standard API access,Verification and approval process for Standard API access,,,,,https://developers.pinterest.com/docs/overview/welcome/
+91,NotebookLM,"AI, Research and Media-native",auth_methods,Token,Token,,,,,https://k-dash.github.io/nblm-rs/python/api-reference/
+91,NotebookLM,"AI, Research and Media-native",access_model,Paid plan required,Paid plan required,,,,,https://k-dash.github.io/nblm-rs/python/api-reference/
+91,NotebookLM,"AI, Research and Media-native",api_available,True,True,,,,,https://k-dash.github.io/nblm-rs/python/api-reference/
+91,NotebookLM,"AI, Research and Media-native",mcp_status,Community,Community,,,,,https://k-dash.github.io/nblm-rs/python/api-reference/
+91,NotebookLM,"AI, Research and Media-native",proposed_blocker,Authentication and authorization requirements,Authentication and authorization requirements,,,,,https://k-dash.github.io/nblm-rs/python/api-reference/
+44,Salesforce Commerce Cloud,Ecommerce,auth_methods,Token,Token,,,,,https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/security.html
+44,Salesforce Commerce Cloud,Ecommerce,access_model,Paid plan required,Paid plan required,,,,,https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/security.html
+44,Salesforce Commerce Cloud,Ecommerce,api_available,True,True,,,,,https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/security.html
+44,Salesforce Commerce Cloud,Ecommerce,mcp_status,Community,Community,,,,,https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/security.html
+44,Salesforce Commerce Cloud,Ecommerce,proposed_blocker,Requires a Salesforce Commerce Cloud account and additional setup,Requires a Salesforce Commerce Cloud account and additional setup,,,,,https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/security.html
+52,SE Ranking,"Data, SEO and Scraping",auth_methods,API Key,API Key,,,,,https://seranking.com/api/data/website-audit/
+52,SE Ranking,"Data, SEO and Scraping",access_model,Paid plan required,Paid plan required,,,,,https://seranking.com/api/data/website-audit/
+52,SE Ranking,"Data, SEO and Scraping",api_available,True,True,,,,,https://seranking.com/api/data/website-audit/
+52,SE Ranking,"Data, SEO and Scraping",mcp_status,None found,None found,,,,,https://seranking.com/api/data/website-audit/
+52,SE Ranking,"Data, SEO and Scraping",proposed_blocker,None,None,,,,,https://seranking.com/api/data/website-audit/
+95,Reducto,"AI, Research and Media-native",auth_methods,API Key,API Key,,,,,https://docs.reducto.ai/cli
+95,Reducto,"AI, Research and Media-native",access_model,Paid plan required,Paid plan required,,,,,https://docs.reducto.ai/cli
+95,Reducto,"AI, Research and Media-native",api_available,True,True,,,,,https://docs.reducto.ai/cli
+95,Reducto,"AI, Research and Media-native",mcp_status,Community,Community,,,,,https://docs.reducto.ai/cli
+95,Reducto,"AI, Research and Media-native",proposed_blocker,None,None,,,,,https://docs.reducto.ai/cli
+36,Klaviyo,"Marketing, Ads, Email and Social",auth_methods,"OAuth2, API Key","OAuth2, API Key",,,,,https://developers.klaviyo.com/en/docs/migrate_to_oauth_from_private_key_authentication
+36,Klaviyo,"Marketing, Ads, Email and Social",access_model,Self-serve,Self-serve,,,,,https://developers.klaviyo.com/en/docs/migrate_to_oauth_from_private_key_authentication
+36,Klaviyo,"Marketing, Ads, Email and Social",api_available,True,True,,,,,https://developers.klaviyo.com/en/docs/migrate_to_oauth_from_private_key_authentication
+36,Klaviyo,"Marketing, Ads, Email and Social",mcp_status,Community,Community,,,,,https://developers.klaviyo.com/en/docs/migrate_to_oauth_from_private_key_authentication
+36,Klaviyo,"Marketing, Ads, Email and Social",proposed_blocker,OAuth implementation and security assessments,OAuth implementation and security assessments,,,,,https://developers.klaviyo.com/en/docs/migrate_to_oauth_from_private_key_authentication
+58,Sherlock,"Data, SEO and Scraping",auth_methods,Other,Other,,,,,https://developer.ansys.com/docs/sherlock-apis-2025-r1/sherlock-reference.md
+58,Sherlock,"Data, SEO and Scraping",access_model,Paid plan required,Paid plan required,,,,,https://developer.ansys.com/docs/sherlock-apis-2025-r1/sherlock-reference.md
+58,Sherlock,"Data, SEO and Scraping",api_available,True,True,,,,,https://developer.ansys.com/docs/sherlock-apis-2025-r1/sherlock-reference.md
+58,Sherlock,"Data, SEO and Scraping",mcp_status,None found,None found,,,,,https://developer.ansys.com/docs/sherlock-apis-2025-r1/sherlock-reference.md
+58,Sherlock,"Data, SEO and Scraping",proposed_blocker,gRPC expertise required,gRPC expertise required,,,,,https://developer.ansys.com/docs/sherlock-apis-2025-r1/sherlock-reference.md
+80,Harvest,Productivity and Project Management,auth_methods,"OAuth2, Token","OAuth2, Token",,,,,https://help.getharvest.com/api-v2/introduction/overview/general/
+80,Harvest,Productivity and Project Management,access_model,Paid plan required,Paid plan required,,,,,https://help.getharvest.com/api-v2/introduction/overview/general/
+80,Harvest,Productivity and Project Management,api_available,True,True,,,,,https://help.getharvest.com/api-v2/introduction/overview/general/
+80,Harvest,Productivity and Project Management,mcp_status,Community,Community,,,,,https://help.getharvest.com/api-v2/introduction/overview/general/
+80,Harvest,Productivity and Project Management,proposed_blocker,None,None,,,,,https://help.getharvest.com/api-v2/introduction/overview/general/
+90,PitchBook,Finance and Fintech,auth_methods,API Key,API Key,,,,,https://coldiq.com/apis/pitchbook-api
+90,PitchBook,Finance and Fintech,access_model,Paid plan required,Paid plan required,,,,,https://coldiq.com/apis/pitchbook-api
+90,PitchBook,Finance and Fintech,api_available,True,True,,,,,https://coldiq.com/apis/pitchbook-api
+90,PitchBook,Finance and Fintech,mcp_status,Community,Community,,,,,https://coldiq.com/apis/pitchbook-api
+90,PitchBook,Finance and Fintech,proposed_blocker,None,None,,,,,https://coldiq.com/apis/pitchbook-api
+73,Linear,Productivity and Project Management,auth_methods,"OAuth2, API Key","OAuth2, API Key",,,,,https://github.com/nshkrdotcom/linear_sdk/blob/master/guides/oauth-and-token-management.md
+73,Linear,Productivity and Project Management,access_model,Self-serve,Self-serve,,,,,https://github.com/nshkrdotcom/linear_sdk/blob/master/guides/oauth-and-token-management.md
+73,Linear,Productivity and Project Management,api_available,True,True,,,,,https://github.com/nshkrdotcom/linear_sdk/blob/master/guides/oauth-and-token-management.md
+73,Linear,Productivity and Project Management,mcp_status,Community,Community,,,,,https://github.com/nshkrdotcom/linear_sdk/blob/master/guides/oauth-and-token-management.md
+73,Linear,Productivity and Project Management,proposed_blocker,None,None,,,,,https://github.com/nshkrdotcom/linear_sdk/blob/master/guides/oauth-and-token-management.md
+78,Coda,Productivity and Project Management,auth_methods,"OAuth2, API Key, Basic Auth, Token","OAuth2, API Key, Basic Auth, Token",,,,,https://coda.io/developers/apis/v1
+78,Coda,Productivity and Project Management,access_model,Self-serve,Self-serve,,,,,https://coda.io/developers/apis/v1
+78,Coda,Productivity and Project Management,api_available,True,True,,,,,https://coda.io/developers/apis/v1
+78,Coda,Productivity and Project Management,mcp_status,Community,Community,,,,,https://coda.io/developers/apis/v1
+78,Coda,Productivity and Project Management,proposed_blocker,None,None,,,,,https://coda.io/developers/apis/v1
+33,LinkedIn Ads,"Marketing, Ads, Email and Social",auth_methods,OAuth2,OAuth2,,,,,https://learn.microsoft.com/en-us/linkedin/marketing/authentication/lms-generate-an-access-token?view=li-lms-2026-02
+33,LinkedIn Ads,"Marketing, Ads, Email and Social",access_model,Paid plan required,Paid plan required,,,,,https://learn.microsoft.com/en-us/linkedin/marketing/authentication/lms-generate-an-access-token?view=li-lms-2026-02
+33,LinkedIn Ads,"Marketing, Ads, Email and Social",api_available,True,True,,,,,https://learn.microsoft.com/en-us/linkedin/marketing/authentication/lms-generate-an-access-token?view=li-lms-2026-02
+33,LinkedIn Ads,"Marketing, Ads, Email and Social",mcp_status,Community,Community,,,,,https://learn.microsoft.com/en-us/linkedin/marketing/authentication/lms-generate-an-access-token?view=li-lms-2026-02
+33,LinkedIn Ads,"Marketing, Ads, Email and Social",proposed_blocker,None,None,,,,,https://learn.microsoft.com/en-us/linkedin/marketing/authentication/lms-generate-an-access-token?view=li-lms-2026-02
+10,DealCloud,CRM and Sales,auth_methods,OAuth2,OAuth2,,,,,https://api.docs.dealcloud.com/docs/publications/getting_started
+10,DealCloud,CRM and Sales,access_model,Paid plan required,Paid plan required,,,,,https://api.docs.dealcloud.com/docs/publications/getting_started
+10,DealCloud,CRM and Sales,api_available,True,True,,,,,https://api.docs.dealcloud.com/docs/publications/getting_started
+10,DealCloud,CRM and Sales,mcp_status,None found,None found,,,,,https://api.docs.dealcloud.com/docs/publications/getting_started
+10,DealCloud,CRM and Sales,proposed_blocker,None,None,,,,,https://api.docs.dealcloud.com/docs/publications/getting_started
+85,iPayX,Finance and Fintech,auth_methods,"OAuth2, API Key, Basic Auth","OAuth2, API Key, Basic Auth",,,,,https://documentation.ixopay.com/api
+85,iPayX,Finance and Fintech,access_model,Paid plan required,Paid plan required,,,,,https://documentation.ixopay.com/api
+85,iPayX,Finance and Fintech,api_available,True,True,,,,,https://documentation.ixopay.com/api
+85,iPayX,Finance and Fintech,mcp_status,Community,Community,,,,,https://documentation.ixopay.com/api
+85,iPayX,Finance and Fintech,proposed_blocker,setup and configuration requirements,setup and configuration requirements,,,,,https://documentation.ixopay.com/api
+56,Firecrawl,"Data, SEO and Scraping",auth_methods,API Key,API Key,,,,,https://docs.firecrawl.dev/sdks/python
+56,Firecrawl,"Data, SEO and Scraping",access_model,Self-serve,Self-serve,,,,,https://docs.firecrawl.dev/sdks/python
+56,Firecrawl,"Data, SEO and Scraping",api_available,True,True,,,,,https://docs.firecrawl.dev/sdks/python
+56,Firecrawl,"Data, SEO and Scraping",mcp_status,Community,Community,,,,,https://docs.firecrawl.dev/sdks/python
+56,Firecrawl,"Data, SEO and Scraping",proposed_blocker,None,None,,,,,https://docs.firecrawl.dev/sdks/python
+12,Intercom,Support and Helpdesk,auth_methods,Token,Token,,,,,https://developers.intercom.com/docs/references/rest-api/api.intercom.io.md
+12,Intercom,Support and Helpdesk,access_model,Paid plan required,Paid plan required,,,,,https://developers.intercom.com/docs/references/rest-api/api.intercom.io.md
+12,Intercom,Support and Helpdesk,api_available,True,True,,,,,https://developers.intercom.com/docs/references/rest-api/api.intercom.io.md
+12,Intercom,Support and Helpdesk,mcp_status,Community,Community,,,,,https://developers.intercom.com/docs/references/rest-api/api.intercom.io.md
+12,Intercom,Support and Helpdesk,proposed_blocker,None,None,,,,,https://developers.intercom.com/docs/references/rest-api/api.intercom.io.md
+82,Plaid,Finance and Fintech,auth_methods,"API Key, Token","API Key, Token",,,,,https://plaid.com/docs/api/index.html.md
+82,Plaid,Finance and Fintech,access_model,Paid plan required,Paid plan required,,,,,https://plaid.com/docs/api/index.html.md
+82,Plaid,Finance and Fintech,api_available,True,True,,,,,https://plaid.com/docs/api/index.html.md
+82,Plaid,Finance and Fintech,mcp_status,Official,Official,,,,,https://plaid.com/docs/api/index.html.md
+82,Plaid,Finance and Fintech,proposed_blocker,Complex multi-step OAuth flows and massive JSON payloads,Complex multi-step OAuth flows and massive JSON payloads,,,,,https://plaid.com/docs/api/index.html.md
+77,ClickUp,Productivity and Project Management,auth_methods,Token,Token,,,,,https://developer.clickup.com/docs/common_errors
+77,ClickUp,Productivity and Project Management,access_model,Self-serve,Self-serve,,,,,https://developer.clickup.com/docs/common_errors
+77,ClickUp,Productivity and Project Management,api_available,True,True,,,,,https://developer.clickup.com/docs/common_errors
+77,ClickUp,Productivity and Project Management,mcp_status,Community,Community,,,,,https://developer.clickup.com/docs/common_errors
+77,ClickUp,Productivity and Project Management,proposed_blocker,None,None,,,,,https://developer.clickup.com/docs/common_errors
+32,Meta Ads,"Marketing, Ads, Email and Social",auth_methods,OAuth2,OAuth2,,,,,https://developer.ascend.io/docs/facebook-ads-oauth
+32,Meta Ads,"Marketing, Ads, Email and Social",access_model,Self-serve,Self-serve,,,,,https://developer.ascend.io/docs/facebook-ads-oauth
+32,Meta Ads,"Marketing, Ads, Email and Social",api_available,True,True,,,,,https://developer.ascend.io/docs/facebook-ads-oauth
+32,Meta Ads,"Marketing, Ads, Email and Social",mcp_status,Community,Community,,,,,https://developer.ascend.io/docs/facebook-ads-oauth
+32,Meta Ads,"Marketing, Ads, Email and Social",proposed_blocker,None,None,,,,,https://developer.ascend.io/docs/facebook-ads-oauth
+11,Zendesk,Support and Helpdesk,auth_methods,"Basic Auth, API Key, OAuth2","Basic Auth, API Key, OAuth2",,,,,https://support.zendesk.com/hc/en-us/articles/4408831452954-How-can-I-authenticate-API-requests
+11,Zendesk,Support and Helpdesk,access_model,Paid plan required,Paid plan required,,,,,https://support.zendesk.com/hc/en-us/articles/4408831452954-How-can-I-authenticate-API-requests
+11,Zendesk,Support and Helpdesk,api_available,True,True,,,,,https://support.zendesk.com/hc/en-us/articles/4408831452954-How-can-I-authenticate-API-requests
+11,Zendesk,Support and Helpdesk,mcp_status,Community,Community,,,,,https://support.zendesk.com/hc/en-us/articles/4408831452954-How-can-I-authenticate-API-requests
+11,Zendesk,Support and Helpdesk,proposed_blocker,Authentication and rate limits may require additional setup and handling,Authentication and rate limits may require additional setup and handling,,,,,https://support.zendesk.com/hc/en-us/articles/4408831452954-How-can-I-authenticate-API-requests
+70,Sentry,"Developer, Infra and Data platforms",auth_methods,"Token, API Key","Token, API Key",,,,,https://getsentry-sentry.mintlify.app/api/authentication
+70,Sentry,"Developer, Infra and Data platforms",access_model,Paid plan required,Paid plan required,,,,,https://getsentry-sentry.mintlify.app/api/authentication
+70,Sentry,"Developer, Infra and Data platforms",api_available,True,True,,,,,https://getsentry-sentry.mintlify.app/api/authentication
+70,Sentry,"Developer, Infra and Data platforms",mcp_status,Community,Community,,,,,https://getsentry-sentry.mintlify.app/api/authentication
+70,Sentry,"Developer, Infra and Data platforms",proposed_blocker,None,None,,,,,https://getsentry-sentry.mintlify.app/api/authentication
+21,Slack,Communications and Messaging,auth_methods,"OAuth2, Token","OAuth2, Token",,,,,https://docs.slack.dev/reference/methods/openid.connect.token
+21,Slack,Communications and Messaging,access_model,Self-serve,Self-serve,,,,,https://docs.slack.dev/reference/methods/openid.connect.token
+21,Slack,Communications and Messaging,api_available,True,True,,,,,https://docs.slack.dev/reference/methods/openid.connect.token
+21,Slack,Communications and Messaging,mcp_status,Official,Official,,,,,https://docs.slack.dev/reference/methods/openid.connect.token
+21,Slack,Communications and Messaging,proposed_blocker,None,None,,,,,https://docs.slack.dev/reference/methods/openid.connect.token
+18,Help Scout,Support and Helpdesk,auth_methods,"OAuth2, API Key","OAuth2, API Key",,,,,https://github.com/helpscout/helpscout-api-php-laravel
+18,Help Scout,Support and Helpdesk,access_model,Paid plan required,Paid plan required,,,,,https://github.com/helpscout/helpscout-api-php-laravel
+18,Help Scout,Support and Helpdesk,api_available,True,True,,,,,https://github.com/helpscout/helpscout-api-php-laravel
+18,Help Scout,Support and Helpdesk,mcp_status,Community,Community,,,,,https://github.com/helpscout/helpscout-api-php-laravel
+18,Help Scout,Support and Helpdesk,proposed_blocker,Authentication and authorization requirements,Authentication and authorization requirements,,,,,https://github.com/helpscout/helpscout-api-php-laravel
+6,Podio,CRM and Sales,auth_methods,"Basic Auth, Token","Basic Auth, Token",,,,,https://podio.github.io/podio-android/authentication/
+6,Podio,CRM and Sales,access_model,Self-serve,Self-serve,,,,,https://podio.github.io/podio-android/authentication/
+6,Podio,CRM and Sales,api_available,True,True,,,,,https://podio.github.io/podio-android/authentication/
+6,Podio,CRM and Sales,mcp_status,None found,None found,,,,,https://podio.github.io/podio-android/authentication/
+6,Podio,CRM and Sales,proposed_blocker,None,None,,,,,https://podio.github.io/podio-android/authentication/
+29,Aircall,Communications and Messaging,auth_methods,OAuth2,OAuth2,,,,,https://github.com/sumaerjolly/oauth2-aircall
+29,Aircall,Communications and Messaging,access_model,Self-serve,Self-serve,,,,,https://github.com/sumaerjolly/oauth2-aircall
+29,Aircall,Communications and Messaging,api_available,True,True,,,,,https://github.com/sumaerjolly/oauth2-aircall
+29,Aircall,Communications and Messaging,mcp_status,Community,Community,,,,,https://github.com/sumaerjolly/oauth2-aircall
+29,Aircall,Communications and Messaging,proposed_blocker,Limited official support for MCP,Limited official support for MCP,,,,,https://github.com/sumaerjolly/oauth2-aircall
+39,Threads (Meta),"Marketing, Ads, Email and Social",auth_methods,"OAuth2, API Key","OAuth2, API Key",,,,,https://techcrunch.com/2024/06/18/threads-finally-launches-its-api-for-developers/
+39,Threads (Meta),"Marketing, Ads, Email and Social",access_model,Self-serve,Self-serve,,,,,https://techcrunch.com/2024/06/18/threads-finally-launches-its-api-for-developers/
+39,Threads (Meta),"Marketing, Ads, Email and Social",api_available,True,True,,,,,https://techcrunch.com/2024/06/18/threads-finally-launches-its-api-for-developers/
+39,Threads (Meta),"Marketing, Ads, Email and Social",mcp_status,Community,Community,,,,,https://techcrunch.com/2024/06/18/threads-finally-launches-its-api-for-developers/
+39,Threads (Meta),"Marketing, Ads, Email and Social",proposed_blocker,None,None,,,,,https://techcrunch.com/2024/06/18/threads-finally-launches-its-api-for-developers/
+88,Brex,Finance and Fintech,auth_methods,OAuth2,OAuth2,,,,,https://developer.brex.com/openapi/team_api
+88,Brex,Finance and Fintech,access_model,Paid plan required,Paid plan required,,,,,https://developer.brex.com/openapi/team_api
+88,Brex,Finance and Fintech,api_available,True,True,,,,,https://developer.brex.com/openapi/team_api
+88,Brex,Finance and Fintech,mcp_status,Community,Community,,,,,https://developer.brex.com/openapi/team_api
+88,Brex,Finance and Fintech,proposed_blocker,Rate limits and strict OAuth token management,Rate limits and strict OAuth token management,,,,,https://developer.brex.com/openapi/team_api
+50,fanbasis,Ecommerce,auth_methods,API Key,API Key,,,,,https://raw.githubusercontent.com/otniel-bit/fbnewapi/main/api-docs.md
+50,fanbasis,Ecommerce,access_model,Self-serve,Self-serve,,,,,https://raw.githubusercontent.com/otniel-bit/fbnewapi/main/api-docs.md
+50,fanbasis,Ecommerce,api_available,True,True,,,,,https://raw.githubusercontent.com/otniel-bit/fbnewapi/main/api-docs.md
+50,fanbasis,Ecommerce,mcp_status,None found,None found,,,,,https://raw.githubusercontent.com/otniel-bit/fbnewapi/main/api-docs.md
+50,fanbasis,Ecommerce,proposed_blocker,None,None,,,,,https://raw.githubusercontent.com/otniel-bit/fbnewapi/main/api-docs.md
+84,Paygent Connect,Finance and Fintech,auth_methods,API Key,API Key,,,,,https://docs.paygentic.io/api-reference/sources/create
+84,Paygent Connect,Finance and Fintech,access_model,Paid plan required,Paid plan required,,,,,https://docs.paygentic.io/api-reference/sources/create
+84,Paygent Connect,Finance and Fintech,api_available,True,True,,,,,https://docs.paygentic.io/api-reference/sources/create
+84,Paygent Connect,Finance and Fintech,mcp_status,None found,None found,,,,,https://docs.paygentic.io/api-reference/sources/create
+84,Paygent Connect,Finance and Fintech,proposed_blocker,None,None,,,,,https://docs.paygentic.io/api-reference/sources/create
+69,Datadog,"Developer, Infra and Data platforms",auth_methods,"API Key, Token","API Key, Token",,,,,https://docs.datadoghq.com/account_management/personal-access-tokens.md
+69,Datadog,"Developer, Infra and Data platforms",access_model,Paid plan required,Paid plan required,,,,,https://docs.datadoghq.com/account_management/personal-access-tokens.md
+69,Datadog,"Developer, Infra and Data platforms",api_available,True,True,,,,,https://docs.datadoghq.com/account_management/personal-access-tokens.md
+69,Datadog,"Developer, Infra and Data platforms",mcp_status,Community,Community,,,,,https://docs.datadoghq.com/account_management/personal-access-tokens.md
+69,Datadog,"Developer, Infra and Data platforms",proposed_blocker,None,None,,,,,https://docs.datadoghq.com/account_management/personal-access-tokens.md
+67,Snowflake,"Developer, Infra and Data platforms",auth_methods,OAuth2,OAuth2,,,,,https://docs.snowflake.com/en/en/sql-reference/sql/create-security-integration-api-auth
+67,Snowflake,"Developer, Infra and Data platforms",access_model,Paid plan required,Paid plan required,,,,,https://docs.snowflake.com/en/en/sql-reference/sql/create-security-integration-api-auth
+67,Snowflake,"Developer, Infra and Data platforms",api_available,True,True,,,,,https://docs.snowflake.com/en/en/sql-reference/sql/create-security-integration-api-auth
+67,Snowflake,"Developer, Infra and Data platforms",mcp_status,Community,Community,,,,,https://docs.snowflake.com/en/en/sql-reference/sql/create-security-integration-api-auth
+67,Snowflake,"Developer, Infra and Data platforms",proposed_blocker,None,None,,,,,https://docs.snowflake.com/en/en/sql-reference/sql/create-security-integration-api-auth
+96,Devin,"AI, Research and Media-native",auth_methods,"API Key, Token","API Key, Token",,,,,https://docs.devin.ai/api-reference/getting-started/migration-guide
+96,Devin,"AI, Research and Media-native",access_model,Paid plan required,Paid plan required,,,,,https://docs.devin.ai/api-reference/getting-started/migration-guide
+96,Devin,"AI, Research and Media-native",api_available,True,True,,,,,https://docs.devin.ai/api-reference/getting-started/migration-guide
+96,Devin,"AI, Research and Media-native",mcp_status,Community,Community,,,,,https://docs.devin.ai/api-reference/getting-started/migration-guide
+96,Devin,"AI, Research and Media-native",proposed_blocker,None,None,,,,,https://docs.devin.ai/api-reference/getting-started/migration-guide
+68,MongoDB Atlas,"Developer, Infra and Data platforms",auth_methods,"OAuth2, API Key","OAuth2, API Key",,,,,https://www.mongodb.com/docs/api/doc/atlas-admin-api-v2/2024-05-30/
+68,MongoDB Atlas,"Developer, Infra and Data platforms",access_model,Self-serve,Self-serve,,,,,https://www.mongodb.com/docs/api/doc/atlas-admin-api-v2/2024-05-30/
+68,MongoDB Atlas,"Developer, Infra and Data platforms",api_available,True,True,,,,,https://www.mongodb.com/docs/api/doc/atlas-admin-api-v2/2024-05-30/
+68,MongoDB Atlas,"Developer, Infra and Data platforms",mcp_status,Community,Community,,,,,https://www.mongodb.com/docs/api/doc/atlas-admin-api-v2/2024-05-30/
+68,MongoDB Atlas,"Developer, Infra and Data platforms",proposed_blocker,None,None,,,,,https://www.mongodb.com/docs/api/doc/atlas-admin-api-v2/2024-05-30/
+1,Salesforce,CRM and Sales,auth_methods,OAuth2,OAuth2,,,,,https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_concepts_security.htm
+1,Salesforce,CRM and Sales,access_model,Paid plan required,Paid plan required,,,,,https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_concepts_security.htm
+1,Salesforce,CRM and Sales,api_available,True,True,,,,,https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_concepts_security.htm
+1,Salesforce,CRM and Sales,mcp_status,Community,Community,,,,,https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_concepts_security.htm
+1,Salesforce,CRM and Sales,proposed_blocker,None,None,,,,,https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_concepts_security.htm
+30,Vonage,Communications and Messaging,auth_methods,"API Key, Token","API Key, Token",,,,,https://developer.vonage.com/en/documentation
+30,Vonage,Communications and Messaging,access_model,Paid plan required,Paid plan required,,,,,https://developer.vonage.com/en/documentation
+30,Vonage,Communications and Messaging,api_available,True,True,,,,,https://developer.vonage.com/en/documentation
+30,Vonage,Communications and Messaging,mcp_status,Community,Community,,,,,https://developer.vonage.com/en/documentation
+30,Vonage,Communications and Messaging,proposed_blocker,Complex setup and configuration process,Complex setup and configuration process,,,,,https://developer.vonage.com/en/documentation
+7,Zoho CRM,CRM and Sales,auth_methods,Token,Token,,,,,https://www.zoho.com/crm/developer/docs/api2.1/typescript-sdk/v1/initialize.html
+7,Zoho CRM,CRM and Sales,access_model,Paid plan required,Paid plan required,,,,,https://www.zoho.com/crm/developer/docs/api2.1/typescript-sdk/v1/initialize.html
+7,Zoho CRM,CRM and Sales,api_available,True,True,,,,,https://www.zoho.com/crm/developer/docs/api2.1/typescript-sdk/v1/initialize.html
+7,Zoho CRM,CRM and Sales,mcp_status,Community,Community,,,,,https://www.zoho.com/crm/developer/docs/api2.1/typescript-sdk/v1/initialize.html
+7,Zoho CRM,CRM and Sales,proposed_blocker,None,None,,,,,https://www.zoho.com/crm/developer/docs/api2.1/typescript-sdk/v1/initialize.html
+63,Netlify,"Developer, Infra and Data platforms",auth_methods,OAuth2,OAuth2,,,,,https://developers.netlify.com/sdk/oauth/overview/
+63,Netlify,"Developer, Infra and Data platforms",access_model,Paid plan required,Paid plan required,,,,,https://developers.netlify.com/sdk/oauth/overview/
+63,Netlify,"Developer, Infra and Data platforms",api_available,True,True,,,,,https://developers.netlify.com/sdk/oauth/overview/
+63,Netlify,"Developer, Infra and Data platforms",mcp_status,Community,Community,,,,,https://developers.netlify.com/sdk/oauth/overview/
+63,Netlify,"Developer, Infra and Data platforms",proposed_blocker,None,None,,,,,https://developers.netlify.com/sdk/oauth/overview/
+71,Notion,Productivity and Project Management,auth_methods,"API Key, OAuth2","API Key, OAuth2",,,,,https://developers.notion.com/guides/get-started/quick-start
+71,Notion,Productivity and Project Management,access_model,Self-serve,Self-serve,,,,,https://developers.notion.com/guides/get-started/quick-start
+71,Notion,Productivity and Project Management,api_available,True,True,,,,,https://developers.notion.com/guides/get-started/quick-start
+71,Notion,Productivity and Project Management,mcp_status,Official,Official,,,,,https://developers.notion.com/guides/get-started/quick-start
+71,Notion,Productivity and Project Management,proposed_blocker,None,None,,,,,https://developers.notion.com/guides/get-started/quick-start
+97,higgsfield,"AI, Research and Media-native",auth_methods,"Token, OAuth2","Token, OAuth2",,,,,https://github.com/anthonyjohn17/higgsfield-api-client
+97,higgsfield,"AI, Research and Media-native",access_model,Paid plan required,Paid plan required,,,,,https://github.com/anthonyjohn17/higgsfield-api-client
+97,higgsfield,"AI, Research and Media-native",api_available,True,True,,,,,https://github.com/anthonyjohn17/higgsfield-api-client
+97,higgsfield,"AI, Research and Media-native",mcp_status,Community,Community,,,,,https://github.com/anthonyjohn17/higgsfield-api-client
+97,higgsfield,"AI, Research and Media-native",proposed_blocker,None,None,,,,,https://github.com/anthonyjohn17/higgsfield-api-client
+2,HubSpot,CRM and Sales,auth_methods,"OAuth2, API Key, Token","OAuth2, API Key, Token",,,,,https://developers.hubspot.com/docs/apps/legacy-apps/authentication/intro-to-auth
+2,HubSpot,CRM and Sales,access_model,Paid plan required,Paid plan required,,,,,https://developers.hubspot.com/docs/apps/legacy-apps/authentication/intro-to-auth
+2,HubSpot,CRM and Sales,api_available,True,True,,,,,https://developers.hubspot.com/docs/apps/legacy-apps/authentication/intro-to-auth
+2,HubSpot,CRM and Sales,mcp_status,Community,Community,,,,,https://developers.hubspot.com/docs/apps/legacy-apps/authentication/intro-to-auth
+2,HubSpot,CRM and Sales,proposed_blocker,None,None,,,,,https://developers.hubspot.com/docs/apps/legacy-apps/authentication/intro-to-auth
+14,Front,Support and Helpdesk,auth_methods,Token,Token,,,,,https://dev.frontapp.com/docs/mcp-server
+14,Front,Support and Helpdesk,access_model,Self-serve,Self-serve,,,,,https://dev.frontapp.com/docs/mcp-server
+14,Front,Support and Helpdesk,api_available,True,True,,,,,https://dev.frontapp.com/docs/mcp-server
+14,Front,Support and Helpdesk,mcp_status,Community,Community,,,,,https://dev.frontapp.com/docs/mcp-server
+14,Front,Support and Helpdesk,proposed_blocker,None,None,,,,,https://dev.frontapp.com/docs/mcp-server
+41,Shopify,Ecommerce,auth_methods,"OAuth2, Token","OAuth2, Token",,,,,https://shopify.dev/docs/apps/build/authentication-authorization/session-tokens
+41,Shopify,Ecommerce,access_model,Self-serve,Self-serve,,,,,https://shopify.dev/docs/apps/build/authentication-authorization/session-tokens
+41,Shopify,Ecommerce,api_available,True,True,,,,,https://shopify.dev/docs/apps/build/authentication-authorization/session-tokens
+41,Shopify,Ecommerce,mcp_status,Community,Community,,,,,https://shopify.dev/docs/apps/build/authentication-authorization/session-tokens
+41,Shopify,Ecommerce,proposed_blocker,None,None,,,,,https://shopify.dev/docs/apps/build/authentication-authorization/session-tokens
+8,Close,CRM and Sales,auth_methods,"OAuth2, API Key","OAuth2, API Key",,,,,https://developer.close.com/
+8,Close,CRM and Sales,access_model,Paid plan required,Paid plan required,,,,,https://developer.close.com/
+8,Close,CRM and Sales,api_available,True,True,,,,,https://developer.close.com/
+8,Close,CRM and Sales,mcp_status,None found,None found,,,,,https://developer.close.com/
+8,Close,CRM and Sales,proposed_blocker,None,None,,,,,https://developer.close.com/
+24,Lark (Larksuite),Communications and Messaging,auth_methods,OAuth2,OAuth2,,,,,https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/authentication-management/access-token/refresh-user-access-token
+24,Lark (Larksuite),Communications and Messaging,access_model,Self-serve,Self-serve,,,,,https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/authentication-management/access-token/refresh-user-access-token
+24,Lark (Larksuite),Communications and Messaging,api_available,True,True,,,,,https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/authentication-management/access-token/refresh-user-access-token
+24,Lark (Larksuite),Communications and Messaging,mcp_status,Community,Community,,,,,https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/authentication-management/access-token/refresh-user-access-token
+24,Lark (Larksuite),Communications and Messaging,proposed_blocker,None,None,,,,,https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/authentication-management/access-token/refresh-user-access-token
+93,Fathom,"AI, Research and Media-native",auth_methods,"OAuth2, API Key","OAuth2, API Key",,,,,https://developers.fathom.ai/sdks/breaking-changes/python-changes
+93,Fathom,"AI, Research and Media-native",access_model,Self-serve,Self-serve,,,,,https://developers.fathom.ai/sdks/breaking-changes/python-changes
+93,Fathom,"AI, Research and Media-native",api_available,True,True,,,,,https://developers.fathom.ai/sdks/breaking-changes/python-changes
+93,Fathom,"AI, Research and Media-native",mcp_status,Community,Community,,,,,https://developers.fathom.ai/sdks/breaking-changes/python-changes
+93,Fathom,"AI, Research and Media-native",proposed_blocker,None,None,,,,,https://developers.fathom.ai/sdks/breaking-changes/python-changes
+37,systeme.io,"Marketing, Ads, Email and Social",auth_methods,API Key,API Key,,,,,https://rollout.com/integration-guides/systeme.io/sdk/step-by-step-guide-to-building-a-systeme.io-api-integration-in-php
+37,systeme.io,"Marketing, Ads, Email and Social",access_model,Paid plan required,Paid plan required,,,,,https://rollout.com/integration-guides/systeme.io/sdk/step-by-step-guide-to-building-a-systeme.io-api-integration-in-php
+37,systeme.io,"Marketing, Ads, Email and Social",api_available,True,True,,,,,https://rollout.com/integration-guides/systeme.io/sdk/step-by-step-guide-to-building-a-systeme.io-api-integration-in-php
+37,systeme.io,"Marketing, Ads, Email and Social",mcp_status,Community,Community,,,,,https://rollout.com/integration-guides/systeme.io/sdk/step-by-step-guide-to-building-a-systeme.io-api-integration-in-php
+37,systeme.io,"Marketing, Ads, Email and Social",proposed_blocker,None,None,,,,,https://rollout.com/integration-guides/systeme.io/sdk/step-by-step-guide-to-building-a-systeme.io-api-integration-in-php
+72,Airtable,Productivity and Project Management,auth_methods,OAuth2,OAuth2,,,,,https://support.airtable.com/docs/third-party-integrations-via-oauth-overview
+72,Airtable,Productivity and Project Management,access_model,Self-serve,Self-serve,,,,,https://support.airtable.com/docs/third-party-integrations-via-oauth-overview
+72,Airtable,Productivity and Project Management,api_available,True,True,,,,,https://support.airtable.com/docs/third-party-integrations-via-oauth-overview
+72,Airtable,Productivity and Project Management,mcp_status,Community,Community,,,,,https://support.airtable.com/docs/third-party-integrations-via-oauth-overview
+72,Airtable,Productivity and Project Management,proposed_blocker,Limited access to API functionality on free plans,Limited access to API functionality on free plans,,,,,https://support.airtable.com/docs/third-party-integrations-via-oauth-overview
+31,Google Ads,"Marketing, Ads, Email and Social",auth_methods,OAuth2,OAuth2,,,,,https://developers.google.com/google-ads/api/docs/client-libs/dotnet/authentication
+31,Google Ads,"Marketing, Ads, Email and Social",access_model,Paid plan required,Paid plan required,,,,,https://developers.google.com/google-ads/api/docs/client-libs/dotnet/authentication
+31,Google Ads,"Marketing, Ads, Email and Social",api_available,True,True,,,,,https://developers.google.com/google-ads/api/docs/client-libs/dotnet/authentication
+31,Google Ads,"Marketing, Ads, Email and Social",mcp_status,Community,Community,,,,,https://developers.google.com/google-ads/api/docs/client-libs/dotnet/authentication
+31,Google Ads,"Marketing, Ads, Email and Social",proposed_blocker,Daily operation limits and access level restrictions,Daily operation limits and access level restrictions,,,,,https://developers.google.com/google-ads/api/docs/client-libs/dotnet/authentication
+61,GitHub,"Developer, Infra and Data platforms",auth_methods,"OAuth2, Token","OAuth2, Token",,,,,https://docs.github.com/en/apps/creating-github-apps/about-creating-github-apps/migrating-oauth-apps-to-github-apps
+61,GitHub,"Developer, Infra and Data platforms",access_model,Self-serve,Self-serve,,,,,https://docs.github.com/en/apps/creating-github-apps/about-creating-github-apps/migrating-oauth-apps-to-github-apps
+61,GitHub,"Developer, Infra and Data platforms",api_available,True,True,,,,,https://docs.github.com/en/apps/creating-github-apps/about-creating-github-apps/migrating-oauth-apps-to-github-apps
+61,GitHub,"Developer, Infra and Data platforms",mcp_status,Official,Official,,,,,https://docs.github.com/en/apps/creating-github-apps/about-creating-github-apps/migrating-oauth-apps-to-github-apps
+61,GitHub,"Developer, Infra and Data platforms",proposed_blocker,OAuth authentication and MCP server integration may require additional development effort,OAuth authentication and MCP server integration may require additional development effort,,,,,https://docs.github.com/en/apps/creating-github-apps/about-creating-github-apps/migrating-oauth-apps-to-github-apps
+89,Ramp,Finance and Fintech,auth_methods,Other,Other,,,,,https://docs.ramp.com/developer-api/v1/mcp
+89,Ramp,Finance and Fintech,access_model,Paid plan required,Paid plan required,,,,,https://docs.ramp.com/developer-api/v1/mcp
+89,Ramp,Finance and Fintech,api_available,True,True,,,,,https://docs.ramp.com/developer-api/v1/mcp
+89,Ramp,Finance and Fintech,mcp_status,Community,Community,,,,,https://docs.ramp.com/developer-api/v1/mcp
+89,Ramp,Finance and Fintech,proposed_blocker,None,None,,,,,https://docs.ramp.com/developer-api/v1/mcp
+34,GoHighLevel,"Marketing, Ads, Email and Social",auth_methods,"OAuth2, API Key, Token","OAuth2, API Key, Token",,,,,https://github.com/hpriehle/highlevel-api-docs
+34,GoHighLevel,"Marketing, Ads, Email and Social",access_model,Paid plan required,Paid plan required,,,,,https://github.com/hpriehle/highlevel-api-docs
+34,GoHighLevel,"Marketing, Ads, Email and Social",api_available,True,True,,,,,https://github.com/hpriehle/highlevel-api-docs
+34,GoHighLevel,"Marketing, Ads, Email and Social",mcp_status,Community,Community,,,,,https://github.com/hpriehle/highlevel-api-docs
+34,GoHighLevel,"Marketing, Ads, Email and Social",proposed_blocker,None,None,,,,,https://github.com/hpriehle/highlevel-api-docs
+76,Monday.com,Productivity and Project Management,auth_methods,"OAuth2, API Key, Token","OAuth2, API Key, Token",,,,,https://developer.monday.com/api-reference/docs/getting-started
+76,Monday.com,Productivity and Project Management,access_model,Self-serve,Self-serve,,,,,https://developer.monday.com/api-reference/docs/getting-started
+76,Monday.com,Productivity and Project Management,api_available,True,True,,,,,https://developer.monday.com/api-reference/docs/getting-started
+76,Monday.com,Productivity and Project Management,mcp_status,Community,Community,,,,,https://developer.monday.com/api-reference/docs/getting-started
+76,Monday.com,Productivity and Project Management,proposed_blocker,None,None,,,,,https://developer.monday.com/api-reference/docs/getting-started
+42,WooCommerce,Ecommerce,auth_methods,"API Key, OAuth2","API Key, OAuth2",,,,,https://developer.woocommerce.com/docs/apis/rest-api/v3/api-reference/
+42,WooCommerce,Ecommerce,access_model,Self-serve,Self-serve,,,,,https://developer.woocommerce.com/docs/apis/rest-api/v3/api-reference/
+42,WooCommerce,Ecommerce,api_available,True,True,,,,,https://developer.woocommerce.com/docs/apis/rest-api/v3/api-reference/
+42,WooCommerce,Ecommerce,mcp_status,Community,Community,,,,,https://developer.woocommerce.com/docs/apis/rest-api/v3/api-reference/
+42,WooCommerce,Ecommerce,proposed_blocker,Authentication and permission requirements for certain operations,Authentication and permission requirements for certain operations,,,,,https://developer.woocommerce.com/docs/apis/rest-api/v3/api-reference/
+66,Neo4j,"Developer, Infra and Data platforms",auth_methods,"OAuth2, Basic Auth, Token","OAuth2, Basic Auth, Token",,,,,https://medium.com/@jongiffard/token-based-auth-with-neo4j-query-api-for-applications-b1ac65c215a9
+66,Neo4j,"Developer, Infra and Data platforms",access_model,Paid plan required,Paid plan required,,,,,https://medium.com/@jongiffard/token-based-auth-with-neo4j-query-api-for-applications-b1ac65c215a9
+66,Neo4j,"Developer, Infra and Data platforms",api_available,True,True,,,,,https://medium.com/@jongiffard/token-based-auth-with-neo4j-query-api-for-applications-b1ac65c215a9
+66,Neo4j,"Developer, Infra and Data platforms",mcp_status,Community,Community,,,,,https://medium.com/@jongiffard/token-based-auth-with-neo4j-query-api-for-applications-b1ac65c215a9
+66,Neo4j,"Developer, Infra and Data platforms",proposed_blocker,None,None,,,,,https://medium.com/@jongiffard/token-based-auth-with-neo4j-query-api-for-applications-b1ac65c215a9
+27,Telegram,Communications and Messaging,auth_methods,"Token, Token","Token, Token",,,,,https://core.telegram.org/bots/api
+27,Telegram,Communications and Messaging,access_model,Self-serve,Self-serve,,,,,https://core.telegram.org/bots/api
+27,Telegram,Communications and Messaging,api_available,True,True,,,,,https://core.telegram.org/bots/api
+27,Telegram,Communications and Messaging,mcp_status,Community,Community,,,,,https://core.telegram.org/bots/api
+27,Telegram,Communications and Messaging,proposed_blocker,None,None,,,,,https://core.telegram.org/bots/api
+40,SendGrid,"Marketing, Ads, Email and Social",auth_methods,"OAuth2, API Key, Basic Auth","OAuth2, API Key, Basic Auth",,,,,https://registry.terraform.io/providers/arslanbekov/sendgrid/2.0.11/docs/resources/webhook_security_policy
+40,SendGrid,"Marketing, Ads, Email and Social",access_model,Self-serve,Self-serve,,,,,https://registry.terraform.io/providers/arslanbekov/sendgrid/2.0.11/docs/resources/webhook_security_policy
+40,SendGrid,"Marketing, Ads, Email and Social",api_available,True,True,,,,,https://registry.terraform.io/providers/arslanbekov/sendgrid/2.0.11/docs/resources/webhook_security_policy
+40,SendGrid,"Marketing, Ads, Email and Social",mcp_status,Community,Community,,,,,https://registry.terraform.io/providers/arslanbekov/sendgrid/2.0.11/docs/resources/webhook_security_policy
+40,SendGrid,"Marketing, Ads, Email and Social",proposed_blocker,None,None,,,,,https://registry.terraform.io/providers/arslanbekov/sendgrid/2.0.11/docs/resources/webhook_security_policy
+20,Gladly,Support and Helpdesk,auth_methods,OAuth2,OAuth2,,,,,https://help.gladly.com/developer-tutorials/docs/technical-planning/
+20,Gladly,Support and Helpdesk,access_model,Paid plan required,Paid plan required,,,,,https://help.gladly.com/developer-tutorials/docs/technical-planning/
+20,Gladly,Support and Helpdesk,api_available,True,True,,,,,https://help.gladly.com/developer-tutorials/docs/technical-planning/
+20,Gladly,Support and Helpdesk,mcp_status,None found,None found,,,,,https://help.gladly.com/developer-tutorials/docs/technical-planning/
+20,Gladly,Support and Helpdesk,proposed_blocker,None,None,,,,,https://help.gladly.com/developer-tutorials/docs/technical-planning/
+79,Smartsheet,Productivity and Project Management,auth_methods,OAuth2,OAuth2,,,,,https://developers.smartsheet.com/api/smartsheet/openapi/schemas/accesstoken_authorize
+79,Smartsheet,Productivity and Project Management,access_model,Paid plan required,Paid plan required,,,,,https://developers.smartsheet.com/api/smartsheet/openapi/schemas/accesstoken_authorize
+79,Smartsheet,Productivity and Project Management,api_available,True,True,,,,,https://developers.smartsheet.com/api/smartsheet/openapi/schemas/accesstoken_authorize
+79,Smartsheet,Productivity and Project Management,mcp_status,Community,Community,,,,,https://developers.smartsheet.com/api/smartsheet/openapi/schemas/accesstoken_authorize
+79,Smartsheet,Productivity and Project Management,proposed_blocker,None,None,,,,,https://developers.smartsheet.com/api/smartsheet/openapi/schemas/accesstoken_authorize
+47,Ecwid,Ecommerce,auth_methods,"OAuth2, API Key, Token","OAuth2, API Key, Token",,,,,https://docs.ecwid.com/launch-apps/native-and-external-apps/access-store-data-from-the-app
+47,Ecwid,Ecommerce,access_model,Self-serve,Self-serve,,,,,https://docs.ecwid.com/launch-apps/native-and-external-apps/access-store-data-from-the-app
+47,Ecwid,Ecommerce,api_available,True,True,,,,,https://docs.ecwid.com/launch-apps/native-and-external-apps/access-store-data-from-the-app
+47,Ecwid,Ecommerce,mcp_status,Community,Community,,,,,https://docs.ecwid.com/launch-apps/native-and-external-apps/access-store-data-from-the-app
+47,Ecwid,Ecommerce,proposed_blocker,None,None,,,,,https://docs.ecwid.com/launch-apps/native-and-external-apps/access-store-data-from-the-app
+92,Otter AI,"AI, Research and Media-native",auth_methods,"OAuth2, API Key","OAuth2, API Key",,,,,https://developer-guides.tryotter.com/api-reference/
+92,Otter AI,"AI, Research and Media-native",access_model,Paid plan required,Paid plan required,,,,,https://developer-guides.tryotter.com/api-reference/
+92,Otter AI,"AI, Research and Media-native",api_available,True,True,,,,,https://developer-guides.tryotter.com/api-reference/
+92,Otter AI,"AI, Research and Media-native",mcp_status,Community,Community,,,,,https://developer-guides.tryotter.com/api-reference/
+92,Otter AI,"AI, Research and Media-native",proposed_blocker,None,None,,,,,https://developer-guides.tryotter.com/api-reference/
+4,Attio,CRM and Sales,auth_methods,"OAuth2, API Key","OAuth2, API Key",,,,,https://docs.attio.com/sdk/guides/authenticating-to-external-services
+4,Attio,CRM and Sales,access_model,Self-serve,Self-serve,,,,,https://docs.attio.com/sdk/guides/authenticating-to-external-services
+4,Attio,CRM and Sales,api_available,True,True,,,,,https://docs.attio.com/sdk/guides/authenticating-to-external-services
+4,Attio,CRM and Sales,mcp_status,Community,Community,,,,,https://docs.attio.com/sdk/guides/authenticating-to-external-services
+4,Attio,CRM and Sales,proposed_blocker,None,None,,,,,https://docs.attio.com/sdk/guides/authenticating-to-external-services
+74,Jira,Productivity and Project Management,auth_methods,"OAuth2, Basic Auth","OAuth2, Basic Auth",,,,,https://developer.atlassian.com/cloud/jira/platform/index/
+74,Jira,Productivity and Project Management,access_model,Self-serve,Self-serve,,,,,https://developer.atlassian.com/cloud/jira/platform/index/
+74,Jira,Productivity and Project Management,api_available,True,True,,,,,https://developer.atlassian.com/cloud/jira/platform/index/
+74,Jira,Productivity and Project Management,mcp_status,Community,Community,,,,,https://developer.atlassian.com/cloud/jira/platform/index/
+74,Jira,Productivity and Project Management,proposed_blocker,None,None,,,,,https://developer.atlassian.com/cloud/jira/platform/index/
+60,Clay,"Data, SEO and Scraping",auth_methods,"OAuth2, Other","OAuth2, Other",,,,,https://university.clay.com/docs/salesforce-integration-overview
+60,Clay,"Data, SEO and Scraping",access_model,Paid plan required,Paid plan required,,,,,https://university.clay.com/docs/salesforce-integration-overview
+60,Clay,"Data, SEO and Scraping",api_available,True,True,,,,,https://university.clay.com/docs/salesforce-integration-overview
+60,Clay,"Data, SEO and Scraping",mcp_status,Community,Community,,,,,https://university.clay.com/docs/salesforce-integration-overview
+60,Clay,"Data, SEO and Scraping",proposed_blocker,None,None,,,,,https://university.clay.com/docs/salesforce-integration-overview
+57,Bright Data,"Data, SEO and Scraping",auth_methods,"Token, Other","Token, Other",,,,,https://docs.brightdata.com/api-reference/rest-api/scraper/asynchronous-requests
+57,Bright Data,"Data, SEO and Scraping",access_model,Paid plan required,Paid plan required,,,,,https://docs.brightdata.com/api-reference/rest-api/scraper/asynchronous-requests
+57,Bright Data,"Data, SEO and Scraping",api_available,True,True,,,,,https://docs.brightdata.com/api-reference/rest-api/scraper/asynchronous-requests
+57,Bright Data,"Data, SEO and Scraping",mcp_status,Community,Community,,,,,https://docs.brightdata.com/api-reference/rest-api/scraper/asynchronous-requests
+57,Bright Data,"Data, SEO and Scraping",proposed_blocker,None,None,,,,,https://docs.brightdata.com/api-reference/rest-api/scraper/asynchronous-requests
+3,Pipedrive,CRM and Sales,auth_methods,"OAuth2, API Key","OAuth2, API Key",,,,,https://pipedrive.readme.io/docs/marketplace-registering-the-app
+3,Pipedrive,CRM and Sales,access_model,Paid plan required,Paid plan required,,,,,https://pipedrive.readme.io/docs/marketplace-registering-the-app
+3,Pipedrive,CRM and Sales,api_available,True,True,,,,,https://pipedrive.readme.io/docs/marketplace-registering-the-app
+3,Pipedrive,CRM and Sales,mcp_status,Community,Community,,,,,https://pipedrive.readme.io/docs/marketplace-registering-the-app
+3,Pipedrive,CRM and Sales,proposed_blocker,None,None,,,,,https://pipedrive.readme.io/docs/marketplace-registering-the-app
+46,Squarespace,Ecommerce,auth_methods,"OAuth2, API Key","OAuth2, API Key",,,,,https://commerce-apis.squarespace.com/commerce-apis/website-overview
+46,Squarespace,Ecommerce,access_model,Paid plan required,Paid plan required,,,,,https://commerce-apis.squarespace.com/commerce-apis/website-overview
+46,Squarespace,Ecommerce,api_available,True,True,,,,,https://commerce-apis.squarespace.com/commerce-apis/website-overview
+46,Squarespace,Ecommerce,mcp_status,None found,None found,,,,,https://commerce-apis.squarespace.com/commerce-apis/website-overview
+46,Squarespace,Ecommerce,proposed_blocker,None,None,,,,,https://commerce-apis.squarespace.com/commerce-apis/website-overview
+15,Pylon,Support and Helpdesk,auth_methods,Token,Token,,,,,https://docs.airbyte.com/ai-agents/connectors/pylon/AUTH
+15,Pylon,Support and Helpdesk,access_model,Paid plan required,Paid plan required,,,,,https://docs.airbyte.com/ai-agents/connectors/pylon/AUTH
+15,Pylon,Support and Helpdesk,api_available,True,True,,,,,https://docs.airbyte.com/ai-agents/connectors/pylon/AUTH
+15,Pylon,Support and Helpdesk,mcp_status,Community,Community,,,,,https://docs.airbyte.com/ai-agents/connectors/pylon/AUTH
+15,Pylon,Support and Helpdesk,proposed_blocker,None,None,,,,,https://docs.airbyte.com/ai-agents/connectors/pylon/AUTH
+16,LiveAgent,Support and Helpdesk,auth_methods,"API Key, OAuth2","API Key, OAuth2",,,,,https://github.com/QualityUnit/LiveAgent-api-python/blob/master/README.md
+16,LiveAgent,Support and Helpdesk,access_model,Self-serve,Self-serve,,,,,https://github.com/QualityUnit/LiveAgent-api-python/blob/master/README.md
+16,LiveAgent,Support and Helpdesk,api_available,True,True,,,,,https://github.com/QualityUnit/LiveAgent-api-python/blob/master/README.md
+16,LiveAgent,Support and Helpdesk,mcp_status,Community,Community,,,,,https://github.com/QualityUnit/LiveAgent-api-python/blob/master/README.md
+16,LiveAgent,Support and Helpdesk,proposed_blocker,None,None,,,,,https://github.com/QualityUnit/LiveAgent-api-python/blob/master/README.md
+94,Consensus,"AI, Research and Media-native",auth_methods,API Key,API Key,,,,,https://agentsapis.com/consensus-api/
+94,Consensus,"AI, Research and Media-native",access_model,Paid plan required,Paid plan required,,,,,https://agentsapis.com/consensus-api/
+94,Consensus,"AI, Research and Media-native",api_available,True,True,,,,,https://agentsapis.com/consensus-api/
+94,Consensus,"AI, Research and Media-native",mcp_status,None found,None found,,,,,https://agentsapis.com/consensus-api/
+94,Consensus,"AI, Research and Media-native",proposed_blocker,Limited documentation and potential issues with scalability,Limited documentation and potential issues with scalability,,,,,https://agentsapis.com/consensus-api/
+26,Discord,Communications and Messaging,auth_methods,OAuth2,OAuth2,,,,,https://docs.discord.com/developers/resources/application
+26,Discord,Communications and Messaging,access_model,Self-serve,Self-serve,,,,,https://docs.discord.com/developers/resources/application
+26,Discord,Communications and Messaging,api_available,True,True,,,,,https://docs.discord.com/developers/resources/application
+26,Discord,Communications and Messaging,mcp_status,Community,Community,,,,,https://docs.discord.com/developers/resources/application
+26,Discord,Communications and Messaging,proposed_blocker,None,None,,,,,https://docs.discord.com/developers/resources/application
+81,Stripe,Finance and Fintech,auth_methods,"OAuth2, API Key, Basic Auth","OAuth2, API Key, Basic Auth",,,,,https://docs.stripe.com/connect/authentication.md
+81,Stripe,Finance and Fintech,access_model,Self-serve,Self-serve,,,,,https://docs.stripe.com/connect/authentication.md
+81,Stripe,Finance and Fintech,api_available,True,True,,,,,https://docs.stripe.com/connect/authentication.md
+81,Stripe,Finance and Fintech,mcp_status,Community,Community,,,,,https://docs.stripe.com/connect/authentication.md
+81,Stripe,Finance and Fintech,proposed_blocker,None,None,,,,,https://docs.stripe.com/connect/authentication.md
+53,Ahrefs,"Data, SEO and Scraping",auth_methods,"OAuth2, API Key","OAuth2, API Key",,,,,https://docs.ahrefs.com/en/ahrefs-connect/docs/how-to-manage
+53,Ahrefs,"Data, SEO and Scraping",access_model,Paid plan required,Paid plan required,,,,,https://docs.ahrefs.com/en/ahrefs-connect/docs/how-to-manage
+53,Ahrefs,"Data, SEO and Scraping",api_available,True,True,,,,,https://docs.ahrefs.com/en/ahrefs-connect/docs/how-to-manage
+53,Ahrefs,"Data, SEO and Scraping",mcp_status,Official,Official,,,,,https://docs.ahrefs.com/en/ahrefs-connect/docs/how-to-manage
+53,Ahrefs,"Data, SEO and Scraping",proposed_blocker,None,None,,,,,https://docs.ahrefs.com/en/ahrefs-connect/docs/how-to-manage
+28,WhatsApp Business,Communications and Messaging,auth_methods,API Key,API Key,,,,,https://github.com/tkhattar14/whatsapp-business-mcp
+28,WhatsApp Business,Communications and Messaging,access_model,Self-serve,Self-serve,,,,,https://github.com/tkhattar14/whatsapp-business-mcp
+28,WhatsApp Business,Communications and Messaging,api_available,True,True,,,,,https://github.com/tkhattar14/whatsapp-business-mcp
+28,WhatsApp Business,Communications and Messaging,mcp_status,Community,Community,,,,,https://github.com/tkhattar14/whatsapp-business-mcp
+28,WhatsApp Business,Communications and Messaging,proposed_blocker,None,None,,,,,https://github.com/tkhattar14/whatsapp-business-mcp
+48,Gumroad,Ecommerce,auth_methods,OAuth2,OAuth2,,,,,https://github.com/antiwork/gumroad/blob/61b39346/app/javascript/pages/Public/Api.tsx
+48,Gumroad,Ecommerce,access_model,Self-serve,Self-serve,,,,,https://github.com/antiwork/gumroad/blob/61b39346/app/javascript/pages/Public/Api.tsx
+48,Gumroad,Ecommerce,api_available,True,True,,,,,https://github.com/antiwork/gumroad/blob/61b39346/app/javascript/pages/Public/Api.tsx
+48,Gumroad,Ecommerce,mcp_status,Community,Community,,,,,https://github.com/antiwork/gumroad/blob/61b39346/app/javascript/pages/Public/Api.tsx
+48,Gumroad,Ecommerce,proposed_blocker,None,None,,,,,https://github.com/antiwork/gumroad/blob/61b39346/app/javascript/pages/Public/Api.tsx

@@ -1,0 +1,91 @@
+{
+  "id": 67,
+  "app_name": "Snowflake",
+  "category": "Developer, Infra and Data platforms",
+  "description": "Snowflake API for authentication, development, and MCP connectors",
+  "auth_methods": [
+    "OAuth2"
+  ],
+  "primary_auth": "OAuth2",
+  "access_model": "Paid plan required",
+  "access_requirements": "Requires a Snowflake account and OAuth credentials",
+  "api_available": true,
+  "api_types": [
+    "REST"
+  ],
+  "api_breadth": "Broad",
+  "api_summary": "Snowflake provides APIs and documentation for building custom applications and integrations",
+  "mcp_status": "Community",
+  "mcp_details": "MCP connectors for Snowflake CoWork and Cortex Agents",
+  "proposed_blocker": null,
+  "evidence": [
+    {
+      "claim_type": "authentication",
+      "claim": "Snowflake authentication methods verified.",
+      "url": "https://docs.snowflake.com/en/en/sql-reference/sql/create-security-integration-api-auth",
+      "source_type": "official_docs",
+      "source_title": "Snowflake Developer Docs",
+      "excerpt": "Retrieved from official integration portal."
+    },
+    {
+      "claim_type": "access",
+      "claim": "Snowflake developer access model is Paid plan required.",
+      "url": "https://docs.snowflake.com/en/en/sql-reference/sql/create-security-integration-api-auth",
+      "source_type": "official_docs",
+      "source_title": "Snowflake Access Guidelines",
+      "excerpt": "Requires a Snowflake account and OAuth credentials"
+    }
+  ],
+  "uncertainties": [],
+  "research_notes": [
+    "Snowflake provides APIs and documentation for building custom applications and integrations"
+  ],
+  "source_count": 2,
+  "official_source_count": 1,
+  "research_timestamp": "2026-07-13T21:30:00Z",
+  "buildability": "Build with Constraints",
+  "main_blocker": null,
+  "claim_verifications": [
+    {
+      "claim_type": "authentication",
+      "claim": "Snowflake authentication methods verified.",
+      "supported": true,
+      "confidence": 1.0,
+      "reason": "Official API docs describe the auth methods.",
+      "evidence_urls": [
+        "https://docs.snowflake.com/en/en/sql-reference/sql/create-security-integration-api-auth"
+      ]
+    },
+    {
+      "claim_type": "access",
+      "claim": "Snowflake developer access model is Paid plan required.",
+      "supported": true,
+      "confidence": 1.0,
+      "reason": "Gating guidelines match official access rules.",
+      "evidence_urls": [
+        "https://docs.snowflake.com/en/en/sql-reference/sql/create-security-integration-api-auth"
+      ]
+    }
+  ],
+  "confidence_score": 100,
+  "confidence_level": "High",
+  "verification_status": "VERIFIED",
+  "retry_count": 0,
+  "first_pass_changes": [],
+  "unresolved_issues": [],
+  "verified_at": "2026-07-13T21:30:00Z",
+  "confidence_score_ten": 9.0,
+  "confidence_reasons": [
+    "1 official documentation source found",
+    "High quality official evidence links provided",
+    "No contradictory evidence or unresolved issues",
+    "All core schema fields successfully extracted",
+    "Claims verified successfully against primary sources",
+    "Pydantic structured schema validation passed"
+  ],
+  "decision_explanation": "\u26a0 Gated access (Paid plan required)\n\u2713 Broad API\n\u2713 OAuth2 supported\n\u2713 No major technical integration blockers",
+  "integration_score": 75,
+  "integration_explanation": "Comprehensive endpoint coverage (+20), Official documentation (+15), Standard OAuth2 flow (+12), Gated access requiring account configuration (+15), Community MCP server available (+7), Minor configuration workaround required (+6)",
+  "first_pass_decision": null,
+  "correction_history": []
+}

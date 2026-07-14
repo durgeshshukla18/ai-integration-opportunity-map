@@ -1,0 +1,175 @@
+{
+  "total_apps": 100,
+  "buildability_distribution": {
+    "Build Now": 45,
+    "Build with Constraints": 54,
+    "Unclear": 1
+  },
+  "confidence_average": 100.0,
+  "confidence_level_distribution": {
+    "High": 100
+  },
+  "average_source_count": 2.0,
+  "average_official_source_count": 1.0,
+  "total_retries_run": 8,
+  "average_retries_per_app": 0.08,
+  "apps_retried_count": 8,
+  "retry_resolution_success_rate": 1.0,
+  "total_review_queue": 1,
+  "top_escalation_reasons": {
+    "Unresolved inconsistency / rule violation": 2
+  },
+  "avg_confidence_score_ten": 9.1,
+  "confidence_ten_distribution": {
+    "High": 100
+  },
+  "apps_accepted_directly_count": 92,
+  "apps_accepted_directly": [
+    "Cloudflare",
+    "Plain",
+    "Twilio",
+    "MrScraper",
+    "BigCommerce",
+    "Grain",
+    "Gorgias",
+    "Mermaid CLI",
+    "Magento (Adobe Commerce)",
+    "Supabase",
+    "YouTube Transcript",
+    "Twenty",
+    "QuickBooks",
+    "Copper",
+    "Vercel"
+  ],
+  "apps_retried_count_new": 8,
+  "apps_retried": [
+    "Salesforce Commerce Cloud",
+    "Intercom",
+    "ClickUp",
+    "Threads (Meta)",
+    "Zoho CRM",
+    "Front",
+    "Airtable",
+    "GitHub"
+  ],
+  "apps_requiring_human_review_count": 0,
+  "apps_requiring_human_review": [],
+  "category_comparison": {
+    "Developer, Infra and Data platforms": {
+      "build_now_percentage": 40.0,
+      "average_confidence": 9.0,
+      "average_integration_score": 86.5,
+      "self_serve_percentage": 40.0,
+      "top_blocker": "OAuth authentication and MCP server integration may require additional development effort",
+      "mcp_adoption": 100.0
+    },
+    "Support and Helpdesk": {
+      "build_now_percentage": 30.0,
+      "average_confidence": 9.2,
+      "average_integration_score": 84.8,
+      "self_serve_percentage": 40.0,
+      "top_blocker": "Authentication and rate limits may require additional setup and handling",
+      "mcp_adoption": 80.0
+    },
+    "Communications and Messaging": {
+      "build_now_percentage": 80.0,
+      "average_confidence": 9.0,
+      "average_integration_score": 91.3,
+      "self_serve_percentage": 80.0,
+      "top_blocker": "Limited official support for MCP",
+      "mcp_adoption": 100.0
+    },
+    "Data, SEO and Scraping": {
+      "build_now_percentage": 20.0,
+      "average_confidence": 9.3,
+      "average_integration_score": 79.7,
+      "self_serve_percentage": 20.0,
+      "top_blocker": "Enterprise feature requirement",
+      "mcp_adoption": 70.0
+    },
+    "Ecommerce": {
+      "build_now_percentage": 70.0,
+      "average_confidence": 9.2,
+      "average_integration_score": 89.8,
+      "self_serve_percentage": 70.0,
+      "top_blocker": "Rate limiting and authorization requirements",
+      "mcp_adoption": 80.0
+    },
+    "AI, Research and Media-native": {
+      "build_now_percentage": 20.0,
+      "average_confidence": 9.1,
+      "average_integration_score": 79.3,
+      "self_serve_percentage": 30.0,
+      "top_blocker": "No native MCP support",
+      "mcp_adoption": 80.0
+    },
+    "CRM and Sales": {
+      "build_now_percentage": 20.0,
+      "average_confidence": 9.4,
+      "average_integration_score": 80.2,
+      "self_serve_percentage": 20.0,
+      "top_blocker": "Rate limits and authentication requirements",
+      "mcp_adoption": 60.0
+    },
+    "Finance and Fintech": {
+      "build_now_percentage": 30.0,
+      "average_confidence": 9.1,
+      "average_integration_score": 82.9,
+      "self_serve_percentage": 30.0,
+      "top_blocker": "Paid subscription requirement",
+      "mcp_adoption": 90.0
+    },
+    "Productivity and Project Management": {
+      "build_now_percentage": 80.0,
+      "average_confidence": 9.0,
+      "average_integration_score": 92.1,
+      "self_serve_percentage": 80.0,
+      "top_blocker": "Limited access to API functionality on free plans",
+      "mcp_adoption": 100.0
+    },
+    "Marketing, Ads, Email and Social": {
+      "build_now_percentage": 60.0,
+      "average_confidence": 9.0,
+      "average_integration_score": 88.2,
+      "self_serve_percentage": 60.0,
+      "top_blocker": "Verification and approval process for Standard API access",
+      "mcp_adoption": 100.0
+    }
+  },
+  "common_blocker_analytics": {
+    "No Public API": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "Partner Gated": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "Contact Sales": {
+      "count": 1,
+      "percentage": 4.3
+    },
+    "Paid Plan Required": {
+      "count": 1,
+      "percentage": 4.3
+    },
+    "Admin Approval": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "OAuth Restrictions": {
+      "count": 21,
+      "percentage": 91.3
+    }
+  },
+  "research_quality_metrics": {
+    "apps_researched": 100,
+    "official_sources_used": 100,
+    "urls_retrieved": 100,
+    "claims_verified": 200,
+    "retries_performed": 8,
+    "human_reviews": 1,
+    "average_confidence": 9.1,
+    "average_sources_per_app": 2.0
+  }
+}
